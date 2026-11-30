@@ -1,7 +1,5 @@
 # LIMO VIP SERVICE
 
-Static demo website. Open `index.html` locally or deploy this folder as a static site.
+Static demo website for LIMO VIP SERVICE.
 
-Important: this is a front-end demonstration only. Booking submission, live vehicle/driver availability, secure admin authentication, database storage, email/SMS, and card payments are not connected.
-
-The displayed per-kilometre rates and fixed fee are illustrative demo values and must be replaced with approved business pricing before publication to customers.
+Upload all files in this folder to the root of the GitHub repository. The site is a front-end demo only; booking submission, live availability, authentication, payments and server storage are not connected.
