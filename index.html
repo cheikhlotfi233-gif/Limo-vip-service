@@ -72,6 +72,13 @@ body.light{background:#f2eee5;color:#19232d}body.light .site-header{background:r
 .rtl .service-card,.rtl .vehicle-card{text-align:right}
 .rtl .nav{direction:rtl}
 
+
+/* Luxury image treatment: consistent frames, clean crops, crisp rendering */
+.hero-image{overflow:hidden}
+.hero-image img{width:100%;height:100%;object-fit:cover;object-position:center center}
+.service-card img,.vehicle-card img{width:100%;aspect-ratio:16/9;height:auto;min-height:210px;max-height:300px;object-fit:cover;object-position:center;display:block}
+.service-card,.vehicle-card{overflow:hidden}
+
 </style>
 </head>
 <body>
@@ -92,7 +99,7 @@ body.light{background:#f2eee5;color:#19232d}body.light .site-header{background:r
   <p>Voyagez en toute sérénité avec une expérience de transport haut de gamme, confortable et personnalisée, selon votre itinéraire en Europe.</p>
   <div class="actions"><a class="button" href="#contact">➤ Demander un devis</a><a class="button outline" href="#services">Découvrir nos services</a></div>
  </div>
- <div class="hero-image"><img src="hero-paris-luxury.png" alt="Voiture de luxe dans une ville européenne"></div>
+ <div class="hero-image"><img src="hero-paris-luxury.jpg" alt="Voiture de luxe dans une ville européenne"></div>
 </section>
 <div class="trust-strip">
  <div class="trust-item"><span class="trust-icon">◇</span><span>Confort<br>Premium</span></div>
@@ -104,9 +111,9 @@ body.light{background:#f2eee5;color:#19232d}body.light .site-header{background:r
 <section class="section" id="services">
  <h2 class="section-title">Nos Services</h2><p class="section-lead">Des déplacements élégants, confortables et organisés selon vos besoins.</p>
  <div class="service-grid">
-  <article class="service-card"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=85" alt="Service de chauffeur privé" loading="lazy"><div class="card-content"><h3>Chauffeur privé</h3><p>Transferts aéroport, gares, hôtels et déplacements privés avec chauffeur.</p><a class="text-link" href="#contact">En savoir plus →</a></div></article>
-  <article class="service-card"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1400&q=85" alt="Voyage longue distance" loading="lazy"><div class="card-content"><h3>Voyages longue distance</h3><p>Trajets interurbains et transfrontaliers dans le confort, selon disponibilité.</p><a class="text-link" href="#contact">En savoir plus →</a></div></article>
-  <article class="service-card"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85" alt="Mobilité professionnelle" loading="lazy"><div class="card-content"><h3>Mobilité professionnelle</h3><p>Transport pour rendez-vous, événements et déplacements d’affaires.</p><a class="text-link" href="#contact">En savoir plus →</a></div></article>
+  <article class="service-card"><img src="chauffeur-business.jpg" alt="Service de chauffeur privé" loading="lazy"><div class="card-content"><h3>Chauffeur privé</h3><p>Transferts aéroport, gares, hôtels et déplacements privés avec chauffeur.</p><a class="text-link" href="#contact">En savoir plus →</a></div></article>
+  <article class="service-card"><img src="long-distance-coast.jpg" alt="Voyage longue distance" loading="lazy"><div class="card-content"><h3>Voyages longue distance</h3><p>Trajets interurbains et transfrontaliers dans le confort, selon disponibilité.</p><a class="text-link" href="#contact">En savoir plus →</a></div></article>
+  <article class="service-card"><img src="vip-events.jpg" alt="Mobilité professionnelle" loading="lazy"><div class="card-content"><h3>Mobilité professionnelle</h3><p>Transport pour rendez-vous, événements et déplacements d’affaires.</p><a class="text-link" href="#contact">En savoir plus →</a></div></article>
   <article class="service-card"><img src="premium-sport.jpg" alt="Transport VIP et événements"><div class="card-content"><h3>Événements & VIP</h3><p>Une expérience raffinée pour vos invités et occasions spéciales.</p><a class="text-link" href="#contact">En savoir plus →</a></div></article>
  </div>
 </section>
