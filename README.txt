@@ -1,18 +1,8 @@
-LIMO VIP SERVICES — Site complet
+LIMO VIP SERVICES — Site multi-pages
 
-1) Décompressez ce dossier.
-2) Ouvrez index.html pour prévisualiser le site.
-3) Les boutons de navigation ouvrent les pages HTML du dossier.
-4) Le logo et les photos sont chargés depuis le dépôt GitHub public existant; une connexion Internet est nécessaire pour les afficher.
-5) Le formulaire reste une demande de démonstration et ne transmet pas encore les demandes à un serveur.
+Ouvrir index.html pour commencer.
+Pages principales : index.html, services.html, fleet.html, process.html, about.html, contact.html, reservation.html.
+Pages de détail : service-1.html à service-4.html et vehicule-1.html à vehicule-4.html.
+Toutes les images nécessaires sont incluses dans ce dossier.
 
-Pages incluses :
-- index.html
-- services.html
-- fleet.html
-- process.html
-- about.html
-- contact.html
-- reservation.html
-
-Important : ce ZIP est une version de test à examiner avant de remplacer les fichiers sur GitHub. Ne supprimez pas l'ancienne version avant vérification.
+Important : le formulaire vérifie les champs et prépare le texte de la demande, mais l'envoi direct n'est pas encore activé. Pour cela, il faut fournir le numéro WhatsApp officiel ou l'adresse e-mail de réception de LIMO VIP SERVICES.
