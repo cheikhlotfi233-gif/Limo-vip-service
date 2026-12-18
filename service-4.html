@@ -141,6 +141,24 @@ body.light .page-hero h1{
   .nav .nav-quote{padding-left:11px!important;padding-right:11px!important}
 }
 
+
+/* Scroll-centred luxury navigation */
+.site-header{isolation:isolate}
+.nav{position:relative;display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:clamp(8px,1.4vw,18px);overflow:hidden;white-space:nowrap;padding:9px 0 14px;max-width:100%;}
+.nav a,.nav .nav-quote{flex:0 0 auto;transform:scale(.88);opacity:.38;filter:blur(1.7px);transition:transform .48s cubic-bezier(.2,.75,.25,1),opacity .38s ease,filter .38s ease,background .3s ease,box-shadow .3s ease;will-change:transform,opacity,filter;}
+.nav a.nav-focus{transform:scale(1.08);opacity:1;filter:blur(0);position:relative;z-index:2;background:linear-gradient(135deg,#ffe5ad,#d49a37)!important;color:#17120a!important;box-shadow:0 7px 18px rgba(216,170,85,.22);font-weight:700;}
+.nav a.nav-near{transform:scale(.96);opacity:.68;filter:blur(.65px)}
+.nav a.nav-far{transform:scale(.84);opacity:.27;filter:blur(2.2px)}
+.nav .nav-quote{margin-left:0!important;border:1px solid var(--gold)!important}
+@media(max-width:600px){
+ .site-header{padding-left:3%;padding-right:3%}
+ .nav{justify-content:flex-start!important;gap:12px!important;padding:8px max(3vw,calc((100vw - 360px)/2)) 12px!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+ .nav::-webkit-scrollbar{display:none}
+ .nav a,.nav .nav-quote{font-size:10px!important;padding:9px 13px!important;min-height:36px!important;border-radius:13px!important;scroll-snap-align:center}
+ .nav a.nav-focus{transform:scale(1.06)}
+}
+@media(prefers-reduced-motion:reduce){.nav a,.nav .nav-quote{transition:none}}
+
 </style></head><body><header class="site-header"><div class="topbar"><a class="brand" href="index.html" aria-label="LIMO VIP SERVICES - Accueil"><img class="brand-logo" src="Logo LVS de luxe – Limo VIP Services.png" alt="Logo officiel LIMO VIP SERVICES"></a><div class="tools"><select aria-label="Language" class="language" id="language"><option value="fr">🇫🇷 FR</option><option value="en">🇬🇧 EN</option><option value="ar">عربي</option><option value="de">🇩🇪 DE</option><option value="it">🇮🇹 IT</option><option value="es">🇪🇸 ES</option></select><button class="theme-button" id="themeToggle" type="button" aria-label="Changer le thème">☾ Mode sombre</button></div></div><nav class="nav" aria-label="Navigation principale"><a href="index.html">⌂ Accueil</a><a href="services.html">Nos Services</a><a href="fleet.html">Notre Flotte</a><a href="process.html">Comment ça marche</a><a href="about.html">À propos</a><a href="contact.html">Contact</a><a class="nav-quote" href="reservation.html">Réserver / Devis</a></nav></header><main><section class="page-hero"><span class="eyebrow">NOS PRESTATIONS</span><h1>Événements & VIP</h1><p>Une expérience raffinée pour vos invités et occasions spéciales.</p></section><section class="detail-layout"><img src="premium-sport.jpg" alt="Événements & VIP"><div><h2>Événements & VIP</h2><p>Une prestation de transport pensée pour les événements, les invités et les occasions particulières.</p><p>Chaque demande est étudiée individuellement. La prestation et sa disponibilité sont confirmées avant réservation.</p><a class="button" href="reservation.html">Demander un devis</a> <a class="button outline" href="services.html">Tous les services</a></div></section></main><footer><div><strong>LIMO VIP SERVICES</strong><br>Luxury. Trust. Connections.</div><div class="footer-links"><a href="services.html">Services</a><a href="fleet.html">Flotte</a><a href="process.html">Comment ça marche</a><a href="about.html">À propos</a><a href="contact.html">Contact</a><a href="reservation.html">Réservation</a></div><div>© <span class="year"></span> LIMO VIP SERVICES</div></footer><script>
 const toggle=document.getElementById('themeToggle');
 function setTheme(light){document.body.classList.toggle('light',light);toggle.textContent=light?'☀ Mode clair':'☾ Mode sombre';try{localStorage.setItem('limo-theme',light?'light':'dark')}catch(e){}}
@@ -280,4 +298,44 @@ body.light .faq summary{color:#76531e}
 })();
 </script>
 
+<!-- Scroll-centred luxury navigation controller -->
+<script>
+(()=>{
+ const nav=document.querySelector('.site-header .nav');
+ if(!nav)return;
+ const links=[...nav.querySelectorAll('a')];
+ if(!links.length)return;
+ const file=location.pathname.split('/').pop()||'index.html';
+ let current=links.findIndex(a=>{try{return new URL(a.href,location.href).pathname.split('/').pop()===file}catch(e){return false}});
+ if(current<0)current=0;
+ let active=current,raf=0;
+ const center=(el)=>{
+   if(!el)return;
+   const left=el.offsetLeft-(nav.clientWidth-el.offsetWidth)/2;
+   nav.scrollTo({left:Math.max(0,left),behavior:'smooth'});
+ };
+ const paint=(index,move=true)=>{
+   active=Math.max(0,Math.min(links.length-1,index));
+   links.forEach((a,i)=>{
+     a.classList.toggle('nav-focus',i===active);
+     a.classList.toggle('nav-near',Math.abs(i-active)===1);
+     a.classList.toggle('nav-far',Math.abs(i-active)>1);
+     if(i===active){a.setAttribute('aria-current','page');}else{a.removeAttribute('aria-current');}
+   });
+   if(move)center(links[active]);
+ };
+ const update=()=>{
+   raf=0;
+   const max=document.documentElement.scrollHeight-innerHeight;
+   const progress=max>0?Math.min(1,Math.max(0,scrollY/max)):0;
+   const remaining=links.length-1-current;
+   const next=current+(remaining>0?Math.round(progress*remaining):0);
+   if(next!==active)paint(next,true);
+ };
+ paint(current,true);
+ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(update)},{passive:true});
+ addEventListener('resize',()=>center(links[active]),{passive:true});
+ links.forEach((a,i)=>a.addEventListener('click',()=>paint(i,false)));
+})();
+</script>
 </body></html>
