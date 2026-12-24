@@ -1,387 +1,416 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080a0e"><meta name="description" content="Accueil — LIMO VIP SERVICES, transport privé et mobilité VIP en Europe."><title>Accueil | LIMO VIP SERVICES</title><style>
-:root{--bg:#080a0e;--panel:#11151c;--gold:#d8aa55;--gold2:#f2cf8a;--text:#f7f4ed;--muted:#b9c0c8;--line:rgba(216,170,85,.35);--serif:Georgia,'Times New Roman',serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:125px}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
-.site-header{position:sticky;top:0;z-index:50;background:rgba(6,8,11,.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:0 4%}
-.topbar{max-width:1240px;margin:auto;min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{display:block;width:205px;max-width:34vw;height:auto;max-height:70px;object-fit:contain}
-.tools{display:flex;align-items:center;gap:10px}.language,.theme-button{border:1px solid var(--line);border-radius:30px;background:#121720;color:var(--gold2);padding:10px 14px}.language{width:auto}.theme-button{cursor:pointer}
-.nav{max-width:1240px;margin:auto;display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;padding:0 0 12px}.nav a{font-size:12px;color:#eee9df;padding:11px 15px;border-radius:25px}.nav a:first-child{background:linear-gradient(135deg,#ffe5ad,#d49a37);color:#17120a;font-weight:700}.nav .nav-quote{margin-left:auto;border:1px solid var(--gold);color:var(--gold2)}
-.hero{display:grid;grid-template-columns:.92fr 1.08fr;min-height:440px;background:#090c11;overflow:hidden}.hero-copy{align-self:center;padding:60px 5vw 55px max(5vw,calc((100vw - 1180px)/2))}
-.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:4px;font-weight:700}.hero h1{font:clamp(36px,4.2vw,59px)/1.08 var(--serif);margin:18px 0 15px;letter-spacing:-.5px}.hero h1 em{font-style:italic;color:var(--gold2)}.hero p{max-width:490px;color:#d0d4d8;font-size:14px;line-height:1.8}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.button{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border:1px solid var(--gold);border-radius:30px;background:linear-gradient(135deg,#ffe3a2,#d29a39);color:#17120a;font-size:12px;font-weight:700;cursor:pointer}.button.outline{background:transparent;color:var(--gold2)}
-.hero-image{min-height:440px;position:relative}.hero-image img{width:100%;height:100%;display:block;object-fit:cover}.hero-image:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090c11 0%,transparent 43%)}
-.trust-strip{max-width:1240px;margin:0 auto;padding:17px 3%;display:grid;grid-template-columns:repeat(5,1fr);background:linear-gradient(110deg,#171a20,#0b0d11);border:1px solid var(--line);border-radius:24px;box-shadow:0 12px 35px #0006}
-.trust-item{display:flex;align-items:center;justify-content:center;gap:11px;padding:8px;border-right:1px solid var(--line);font-size:11px;line-height:1.45}.trust-item:last-child{border:0}.trust-icon{font:27px var(--serif);color:var(--gold2)}
-.section{max-width:1240px;margin:auto;padding:58px 4%}.section-title{text-align:center;font:36px var(--serif);color:var(--gold2);margin:0 0 9px}.section-lead{text-align:center;max-width:700px;margin:0 auto 30px;color:var(--muted);font-size:13px;line-height:1.75}
-.service-grid,.fleet-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.service-card,.fleet-card{overflow:hidden;border:1px solid rgba(216,170,85,.65);border-radius:25px;background:#11151b;box-shadow:0 12px 30px #0006;transition:transform .22s,box-shadow .22s}.service-card:hover,.fleet-card:hover{transform:translateY(-5px);box-shadow:0 18px 35px #0008}.service-card>img,.fleet-card>img{display:block;width:100%;height:178px;object-fit:cover}.card-content{padding:17px 18px 20px}.card-content h3{font:21px var(--serif);color:var(--gold2);margin:0 0 9px}.card-content p{min-height:58px;margin:0 0 14px;color:#c4cad1;font-size:12px;line-height:1.7}.text-link{display:inline-block;border:1px solid var(--gold);border-radius:22px;padding:8px 14px;color:var(--gold2);font-size:11px}
-.fleet-section{background:#0e131a;border-block:1px solid var(--line)}.fleet-section .section{padding-top:54px;padding-bottom:58px}.fleet-card .card-content p{min-height:42px}.fleet-card .button{width:100%;padding:10px;font-size:11px}
-.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.process-card{border:1px solid var(--line);border-radius:22px;background:var(--panel);padding:23px}.process-number{font:32px var(--serif);color:var(--gold2)}.process-card h3{font:21px var(--serif);margin:10px 0;color:var(--gold2)}.process-card p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
-.quote-section{padding:62px 0;background:radial-gradient(ellipse at center,#1a160f,#080a0e 72%);border-block:1px solid var(--line)}.quote-layout{max-width:1180px;margin:auto;padding:0 4%;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.quote-copy h2{font:clamp(34px,4vw,45px)/1.12 var(--serif);color:var(--gold2);margin:15px 0}.quote-copy p,.quote-copy li{font-size:13px;color:#c8cdd2;line-height:1.8}.quote-box{padding:26px;border:1px solid #a9823c;border-radius:27px;background:linear-gradient(145deg,#171b22,#090b0f);box-shadow:0 16px 40px #0008}.quote-box h3{font:27px var(--serif);color:var(--gold2);margin:0 0 7px}.quote-box>p{font-size:12px;color:var(--muted);line-height:1.6}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.field label{display:block;color:#e4c98f;font-size:11px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #41434a;border-radius:12px;background:#151a21;color:#fff;min-width:0}.field textarea{min-height:78px;resize:vertical}.full{grid-column:1/-1}.quote-box .button{width:100%;margin-top:14px}.disclaimer{font-size:10px!important;color:#9ea7b0!important;margin-top:12px}
-.faq{max-width:900px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:17px 4px}.faq summary{cursor:pointer;color:var(--gold2);font:18px var(--serif)}.faq details p{color:var(--muted);font-size:13px;line-height:1.7}
-footer{padding:30px 5%;background:#05070a;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#c7cdd3;font-size:12px}footer strong{font:22px var(--serif);color:var(--gold2)}
-body.light{background:#f2eee5;color:#19232d}body.light .site-header{background:rgba(248,245,238,.97)}body.light .nav a{color:#26313c}body.light .hero{background:#e9e1d4}body.light .hero h1{color:#19232d}body.light .hero p{color:#46515c}body.light .trust-strip{background:#e5ded2;color:#26313c}body.light .service-card,body.light .fleet-card,body.light .process-card{background:#fff}body.light .card-content p,body.light .process-card p{color:#53606c}body.light .fleet-section{background:#e8e2d8}body.light .quote-section{background:#e9e2d6}body.light .quote-box{background:#fff}body.light .quote-box>p,body.light .quote-copy p,body.light .quote-copy li{color:#4e5964}body.light .field input,body.light .field select,body.light .field textarea{background:#fff;color:#19232d}body.light footer{background:#e2dbcf;color:#35414c}
-@media(max-width:900px){.service-grid,.fleet-grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr 1fr}.trust-strip{grid-template-columns:repeat(3,1fr)}.trust-item:nth-child(3){border-right:0}.quote-layout{gap:22px}}
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#080b10"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="manifest.webmanifest"><title>LVS — Executive Dashboard</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#080b10;--panel:#10151e;--panel2:#141b26;--stroke:rgba(255,255,255,.075);--gold:#d9b56f;--gold2:#f3d99e;--muted:#8993a3;--text:#f4f5f7;--green:#56d6a0;--blue:#7caeff;--purple:#b49aff;--red:#ff8290}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#7a59251c,transparent 35%),radial-gradient(ellipse at 0% 45%,#31517a13,transparent 32%),var(--bg);color:var(--text);font:14px 'DM Sans',sans-serif;min-height:100vh}button{font:inherit;color:inherit;cursor:pointer}.app{min-height:100vh;display:grid;grid-template-columns:248px 1fr}aside{height:100vh;position:sticky;top:0;padding:25px 16px 18px;border-right:1px solid var(--stroke);background:#0b0f16eF;backdrop-filter:blur(22px);display:flex;flex-direction:column;z-index:10}.brand{display:flex;align-items:center;gap:12px;padding:0 9px 28px}.brand img{width:54px;height:48px;object-fit:contain}.brand b{font:800 11px Manrope;letter-spacing:1.8px}.brand small{display:block;color:var(--gold);font-size:8px;letter-spacing:2.5px;margin-top:5px}.nav-label{font-size:9px;letter-spacing:2px;color:#657080;padding:0 12px;margin:10px 0}.nav{display:grid;gap:5px}.nav button{border:1px solid transparent;background:transparent;color:#9ba5b4;text-align:left;padding:12px;border-radius:12px;display:flex;align-items:center;gap:12px;font-size:12px;transition:.2s}.nav button .ico{width:19px;text-align:center;font-size:16px}.nav button.active{color:var(--gold2);background:linear-gradient(100deg,#d9b56f1c,#d9b56f05);border-color:#d9b56f2c;box-shadow:inset 2px 0 var(--gold)}.nav button:hover{background:#ffffff0a;color:white}.side-bottom{margin-top:auto}.secure{padding:13px;border:1px solid var(--stroke);border-radius:14px;background:linear-gradient(135deg,#171e29,#10151d)}.secure b{font-size:11px}.secure p{font-size:9px;color:var(--muted);line-height:1.55;margin:7px 0 0}.dot{display:inline-block;width:7px;height:7px;background:var(--gold);border-radius:50%;margin-right:7px;box-shadow:0 0 10px #d9b56f88}main{width:100%;max-width:1600px;margin:auto;padding:27px clamp(18px,3vw,46px) 55px;min-width:0}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px}.crumb{color:#778292;font-size:11px}.crumb b{color:#e7e9ee;font-weight:500}.right{display:flex;align-items:center;gap:10px}.iconbtn{height:38px;width:38px;border:1px solid var(--stroke);background:#ffffff06;border-radius:12px;color:#bbc3ce}.profile{display:flex;align-items:center;gap:9px;padding:5px 11px 5px 5px;border:1px solid var(--stroke);border-radius:13px;background:#ffffff05;font-size:10px}.avatar{width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,#f4d99e,#98713b);display:grid;place-items:center;color:#17130c;font-weight:800}.heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:23px}.eyebrow{font-size:9px;letter-spacing:2.8px;color:var(--gold);text-transform:uppercase}.heading h1{font:600 clamp(28px,3vw,39px) 'Manrope',sans-serif;letter-spacing:-.7px;margin:8px 0 5px}.heading p{font-size:11px;color:var(--muted);margin:0}.head-actions{display:flex;gap:8px;align-items:center}.date-chip,.outline-btn{border:1px solid var(--stroke);background:#ffffff05;border-radius:11px;padding:10px 12px;color:#b8c0cc;font-size:10px;white-space:nowrap}.gold-btn{border:1px solid #e2c17d55;background:linear-gradient(135deg,#e3c27e,#b88b48);color:#16130d;border-radius:11px;padding:10px 14px;font-weight:700;font-size:10px;box-shadow:0 7px 24px #d9b56f20}.welcome{position:relative;overflow:hidden;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:23px 25px;border:1px solid #d9b56f2b;border-radius:19px;background:linear-gradient(105deg,#29251d 0%,#171d27 54%,#111925 100%);margin-bottom:20px}.welcome:after{content:'LVS';position:absolute;right:24px;top:50%;transform:translateY(-50%);font:800 100px Manrope;letter-spacing:-9px;color:#d9b56f0b}.welcome-copy{position:relative;z-index:1}.welcome .eyebrow{font-size:8px}.welcome h2{font:600 23px 'Manrope',sans-serif;letter-spacing:-.25px;margin:9px 0 6px}.welcome p{font-size:10px;color:#aab3c0;margin:0;line-height:1.6}.welcome-badge{position:relative;z-index:1;border:1px solid #d9b56f45;background:#d9b56f12;color:var(--gold2);padding:10px 13px;border-radius:12px;font-size:9px;letter-spacing:1px;white-space:nowrap}.section-title{display:flex;justify-content:space-between;align-items:center;margin:24px 0 12px}.section-title h3{font:650 13px Manrope;margin:0}.section-title span{font-size:9px;color:var(--muted)}.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.kpi{padding:15px 16px 14px;border:1px solid var(--stroke);border-radius:16px;background:linear-gradient(145deg,#151c27,#0f141c);min-width:0;position:relative;overflow:hidden}.kpi:after{content:'';position:absolute;width:100px;height:100px;border-radius:50%;right:-45px;top:-48px;background:var(--glow,#d9b56f);opacity:.07;filter:blur(3px)}.kpi-top{display:flex;justify-content:space-between;align-items:center;color:#aab3c0;font-size:9px}.kpi-icon{width:29px;height:29px;border:1px solid color-mix(in srgb,var(--glow,#d9b56f) 35%,transparent);background:color-mix(in srgb,var(--glow,#d9b56f) 10%,transparent);color:var(--glow,#d9b56f);border-radius:9px;display:grid;place-items:center;font-size:14px}.kpi-value{font:700 26px Manrope;letter-spacing:-1px;margin:12px 0 5px}.kpi-foot{font-size:9px;color:#7f8998}.trend{color:var(--green);font-weight:700}.kpi-note{font-size:8px;color:#657080;margin-top:5px}.analytics{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.9fr);gap:12px;margin-top:12px}.panel{border:1px solid var(--stroke);border-radius:17px;background:linear-gradient(145deg,#141b26,#0e131b);padding:17px;min-width:0}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.panel-head h3{font:650 12px Manrope;margin:0}.panel-head p{margin:4px 0 0;color:var(--muted);font-size:9px}.periods{display:flex;gap:3px;padding:3px;background:#080c12;border:1px solid var(--stroke);border-radius:9px}.periods button{border:0;background:transparent;color:#818b9b;padding:6px 8px;border-radius:6px;font-size:8px}.periods button.active{background:#d9b56f20;color:var(--gold2)}.chart-summary{display:flex;align-items:baseline;gap:9px;margin:8px 0 0}.chart-summary strong{font:700 24px Manrope}.chart-summary span{font-size:9px;color:var(--green)}.chart-wrap{height:175px;position:relative;margin-top:8px}.chart-wrap svg{width:100%;height:100%;overflow:visible}.chart-grid{stroke:#ffffff10;stroke-width:1;stroke-dasharray:3 5}.chart-area{fill:url(#areaFill)}.chart-line{fill:none;stroke:#e0bd78;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.chart-point{fill:#f2d99e;stroke:#171b22;stroke-width:3}.chart-labels{display:flex;justify-content:space-between;color:#6f7988;font-size:8px;margin-top:2px}.donut-area{display:flex;align-items:center;justify-content:center;gap:22px;padding:14px 0 9px}.donut{width:142px;height:142px;border-radius:50%;background:conic-gradient(#d9b56f 0 42%,#7caeff 42% 71%,#b49aff 71% 88%,#56d6a0 88% 100%);display:grid;place-items:center;position:relative;flex:none}.donut:before{content:'';position:absolute;inset:13px;border-radius:50%;background:#111721}.donut-center{position:relative;text-align:center}.donut-center b{display:block;font:700 24px Manrope}.donut-center span{font-size:8px;color:var(--muted)}.legend{display:grid;gap:12px;min-width:90px}.legend div{display:flex;align-items:center;gap:7px;color:#aeb7c4;font-size:9px}.legend i{width:7px;height:7px;border-radius:3px;display:inline-block}.bottom-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin-top:12px}.activity-empty{padding:19px 12px;border:1px dashed #ffffff20;border-radius:12px;text-align:center;color:var(--muted);font-size:10px;line-height:1.6}.activity-empty b{display:block;color:#e7e9ee;font:600 11px Manrope;margin-bottom:5px}.quick{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quick button{border:1px solid var(--stroke);background:#ffffff05;border-radius:11px;text-align:left;padding:12px;font-size:9px;color:#d8dde5}.quick button span{display:block;font-size:16px;color:var(--gold2);margin-bottom:7px}.disclaimer{color:#677282;font-size:8px;line-height:1.6;margin:12px 0 0}.page{display:none}.page.active{display:block}.mobile-brand{display:none}
+@media(max-width:1050px){.app{grid-template-columns:215px 1fr}.kpis{grid-template-columns:repeat(2,1fr)}.analytics{grid-template-columns:1fr}.donut-area{justify-content:flex-start;padding-left:8%}}
+@media(max-width:700px){.app{display:block;padding-bottom:76px}aside{position:fixed;top:auto;bottom:0;left:0;right:0;width:100%;height:auto;padding:7px 6px calc(7px + env(safe-area-inset-bottom));border:0;border-top:1px solid var(--stroke);background:#0b0f16f5;backdrop-filter:blur(24px)}aside .brand,aside .nav-label,aside .side-bottom{display:none}.nav{display:flex;justify-content:space-around;gap:2px}.nav button{flex:1;justify-content:center;flex-direction:column;gap:4px;padding:7px 1px;border-radius:10px;font-size:8px;text-align:center;white-space:nowrap}.nav button .ico{font-size:16px;width:auto}.nav button:nth-child(4),.nav button:nth-child(6){display:none}main{padding:15px 13px 28px}.topbar{margin-bottom:23px}.mobile-brand{display:flex;align-items:center;gap:8px}.mobile-brand img{width:33px;height:30px;object-fit:contain}.mobile-brand b{font:800 9px Manrope;letter-spacing:1px}.mobile-brand small{display:block;color:var(--gold);font-size:7px;letter-spacing:1.8px;margin-top:2px}.crumb{display:none}.profile{font-size:0;padding:4px}.profile .avatar{font-size:10px}.heading{align-items:flex-start;flex-direction:column;margin-bottom:16px;gap:10px}.heading h1{font-size:27px}.head-actions{width:100%;justify-content:space-between}.date-chip,.outline-btn,.gold-btn{padding:9px 10px;font-size:9px}.welcome{padding:17px 15px;border-radius:16px;min-height:130px}.welcome h2{font-size:17px;max-width:240px}.welcome p{font-size:9px;max-width:250px}.welcome:after{font-size:68px;right:8px}.welcome-badge{display:none}.section-title{margin:20px 0 10px}.kpis{gap:8px}.kpi{padding:12px 11px;border-radius:14px}.kpi-top{font-size:8px}.kpi-icon{width:25px;height:25px}.kpi-value{font-size:23px;margin:10px 0 4px}.kpi-foot{font-size:8px}.analytics{gap:9px;margin-top:9px}.panel{padding:14px;border-radius:15px}.panel-head h3{font-size:11px}.chart-wrap{height:155px}.chart-summary strong{font-size:21px}.donut-area{gap:20px;justify-content:center;padding:12px 0 7px}.donut{width:125px;height:125px}.legend{gap:10px}.bottom-grid{grid-template-columns:1fr;gap:9px;margin-top:9px}.quick button{padding:11px}.page-heading{font-size:26px}}
 
-@media(max-width:600px){
-  .topbar{min-height:72px;gap:8px}
-  .logo{width:124px;max-width:34vw;max-height:58px;margin:0 auto 0 0;object-fit:contain}
-  .tools{gap:5px}
-  .language,.theme-button{font-size:10px;padding:8px 9px}
-  .language{max-width:68px}
-  .nav{gap:3px;padding:0 0 9px}
-  .nav a{font-size:10px;padding:9px 8px}
-  .nav .nav-quote{margin:4px auto 0}
-  .hero{grid-template-columns:1fr}
-  .hero-image{order:-1;height:270px;min-height:270px}
-  .hero-image img{object-position:center 58%}
-  .hero-image:before{background:linear-gradient(180deg,transparent 55%,#090c11 100%)}
-  .hero-copy{padding:25px 6% 30px}
-  .eyebrow{font-size:10px;letter-spacing:3px}
-  .hero h1{font-size:34px;line-height:1.04;margin:12px 0}
-  .hero p{font-size:13px;line-height:1.65;margin:0}
-  .actions{gap:9px;margin-top:18px}
-  .actions .button{padding:12px 15px;font-size:11px}
-  .trust-strip{grid-template-columns:repeat(2,1fr);border-radius:18px}
-  .trust-item{justify-content:flex-start;border:0}
-  .service-grid,.fleet-grid,.process-grid{grid-template-columns:1fr}
-  .service-card>img,.fleet-card>img{width:100%;height:190px;aspect-ratio:16/9;object-fit:cover;object-position:center;display:block}
-  .service-card,.fleet-card{border-radius:22px}
-  .card-content{padding:16px 17px 19px}
-  .service-card>img{background:#0b0e13}
+/* LVS signature mobile navigation: floating, lifted icons and a confident active state */
+@media(max-width:700px){
+  .app{padding-bottom:112px}
+  aside{left:13px;right:13px;bottom:calc(10px + env(safe-area-inset-bottom));width:auto;height:76px;padding:7px 9px 8px;border:1px solid rgba(222,190,128,.24);border-radius:25px;background:linear-gradient(145deg,rgba(29,34,44,.88),rgba(9,13,20,.91));backdrop-filter:blur(28px) saturate(150%);-webkit-backdrop-filter:blur(28px) saturate(150%);box-shadow:0 16px 42px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.09);overflow:visible}
+  .nav{height:100%;align-items:flex-end;justify-content:space-around;gap:3px;overflow:visible}
+  .nav button{position:relative;isolation:isolate;flex:1;min-width:0;height:100%;padding:0 1px 3px;gap:1px;border:1px solid transparent;border-radius:17px;background:transparent;display:flex;align-items:center;justify-content:flex-end;flex-direction:column;color:#8993a4;font:500 9px 'DM Sans',sans-serif;letter-spacing:.1px;transition:transform .28s cubic-bezier(.2,.85,.25,1),color .25s,background .25s,border-color .25s;transform-origin:center bottom;overflow:visible}
+  .nav button .ico{width:43px;height:43px;display:grid;place-items:center;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(145deg,#252d3a,#131a25);box-shadow:0 8px 18px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.1);font:500 19px 'DM Sans',sans-serif;color:#c2c9d3;transform:translateY(-8px);transition:transform .3s cubic-bezier(.2,.9,.25,1),box-shadow .3s,background .3s,border-color .3s,color .3s}
+  .nav button.active{z-index:3;color:#f4dba8;background:linear-gradient(180deg,rgba(217,181,111,.12),rgba(217,181,111,.025));border-color:rgba(217,181,111,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.04);transform:translateY(-3px) scale(1.035)}
+  .nav button.active .ico{transform:translateY(-13px) scale(1.18);color:#17130d;border-color:rgba(255,229,177,.8);background:linear-gradient(145deg,#f5dfad,#bd914e);box-shadow:0 10px 26px rgba(217,181,111,.28),0 0 0 5px rgba(217,181,111,.07),inset 0 1px 0 rgba(255,255,255,.55)}
+  .nav button:active{transform:translateY(-2px) scale(1.09)}
+  .nav button:active .ico{transform:translateY(-15px) scale(1.24)}
+  .nav button:nth-child(4),.nav button:nth-child(6){display:none}
+  .heading h1{font:600 31px 'Manrope',sans-serif;letter-spacing:-.4px}
+  .welcome h2{font:600 21px 'Manrope',sans-serif}
+}
+@media(max-width:700px){.nav button.tap-pop{transform:translateY(-5px) scale(1.08)}.nav button.tap-pop .ico{transform:translateY(-16px) scale(1.25)}}
+@media(prefers-reduced-motion:reduce){.nav button,.nav button .ico{transition:none}}
 
-  .section{padding:42px 5%}
-  .section-title{font-size:29px}
-  .quote-layout{grid-template-columns:1fr}
-  .quote-copy h2{font-size:34px}
-  .form-grid{grid-template-columns:1fr}
-  .full{grid-column:auto}
+/* LVS refined typography + icon-only floating navigation */
+:root{--font-ui:'DM Sans',sans-serif;--font-display:'Manrope',sans-serif}
+body{font-family:var(--font-ui);letter-spacing:-.12px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.heading h1,.welcome h2{font-family:var(--font-display);font-weight:700;letter-spacing:-1.25px}
+.brand b,.mobile-brand b,.section-title h3,.panel-head h3,.activity-empty b{font-family:var(--font-display);letter-spacing:-.25px}
+.kpi-value,.chart-summary strong,.donut-center b{font-family:var(--font-display);font-weight:800;letter-spacing:-1.15px;font-variant-numeric:tabular-nums}
+.nav button{font-family:var(--font-ui)}
+.nav button .ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;display:block;overflow:visible}
+@media(max-width:700px){
+ .app{padding-bottom:105px}
+ aside{left:16px;right:16px;bottom:calc(13px + env(safe-area-inset-bottom));width:auto;height:65px;padding:0 15px 0;border:1px solid rgba(220,190,132,.16);border-radius:23px;background:rgba(14,19,27,.78);backdrop-filter:blur(30px) saturate(165%);-webkit-backdrop-filter:blur(30px) saturate(165%);box-shadow:0 17px 42px rgba(0,0,0,.46),inset 0 1px 0 rgba(255,255,255,.075);overflow:visible}
+ .nav{height:100%;align-items:center;justify-content:space-between;gap:5px;overflow:visible}
+ .nav button,.nav button.active{position:relative;isolation:isolate;flex:1;min-width:0;height:100%;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0;color:#8792a1;font:600 8px var(--font-ui);letter-spacing:.15px;transition:transform .32s cubic-bezier(.2,.85,.25,1),color .25s;transform-origin:center center;overflow:visible}
+ .nav button .ico{width:auto;height:auto;display:grid;place-items:center;border:0;border-radius:0;background:none;box-shadow:none;color:#aab3c0;transform:translateY(-5px);transition:transform .32s cubic-bezier(.2,.85,.25,1),color .25s,filter .25s}
+ .nav button .ico svg{width:23px;height:23px;stroke-width:1.7}
+ .nav button>span:last-child{transform:translateY(-2px);transition:opacity .25s,color .25s}
+ .nav button.active{color:var(--gold2);background:none;border:0;box-shadow:none;transform:translateY(-5px) scale(1.08)}
+ .nav button.active .ico{color:#f1d59b;transform:translateY(-9px) scale(1.27);filter:drop-shadow(0 5px 10px rgba(217,181,111,.38)) drop-shadow(0 0 7px rgba(217,181,111,.18))}
+ .nav button.active>span:last-child{color:#f0d39a;opacity:1}
+ .nav button:active{background:none;transform:translateY(-5px) scale(1.12)}
+ .nav button:active .ico{transform:translateY(-10px) scale(1.3)}
+ .nav button:nth-child(4),.nav button:nth-child(6){display:none}
+ .nav button.tap-pop{transform:translateY(-6px) scale(1.1)}
+ .nav button.tap-pop .ico{transform:translateY(-10px) scale(1.3);filter:drop-shadow(0 5px 12px rgba(217,181,111,.4))}
+ .heading h1{font:750 30px/1.15 var(--font-display);letter-spacing:-1.2px}
+ .welcome h2{font:700 19px/1.25 var(--font-display);letter-spacing:-.7px}
+}
+@media(prefers-reduced-motion:reduce){.nav button,.nav button .ico,.nav button>span:last-child{transition:none}}
+
+
+
+/* LVS V6 — frameless gold navigation + cohesive 3D surfaces */
+/* Navigation: only the icon responds; never draw a button frame or tile. */
+@media(max-width:700px){
+  .nav button,.nav button.active,.nav button:active,.nav button.tap-pop{
+    background:transparent!important;
+    border:0!important;
+    outline:0!important;
+    box-shadow:none!important;
+    border-radius:0!important;
+  }
+  .nav button{transform:translateY(0) scale(1)!important;color:#8792a1;}
+  .nav button .ico{
+    background:transparent!important;
+    border:0!important;
+    border-radius:0!important;
+    box-shadow:none!important;
+    color:#aab3c0;
+    transform:translateY(-5px) scale(1);
+    filter:none;
+    transition:transform .34s cubic-bezier(.2,.85,.25,1),color .28s,filter .34s;
+  }
+  .nav button.active{color:#f0d39a!important;transform:translateY(0) scale(1)!important;}
+  .nav button.active .ico{
+    color:#f3d99e!important;
+    transform:translateY(-9px) scale(1.32);
+    filter:drop-shadow(0 4px 5px rgba(217,181,111,.48))
+           drop-shadow(0 0 10px rgba(217,181,111,.38))
+           drop-shadow(0 0 18px rgba(217,181,111,.17));
+  }
+  .nav button.active>span:last-child{color:#f3d99e!important;}
+  .nav button:active .ico,.nav button.tap-pop .ico{
+    color:#ffe7b4!important;
+    transform:translateY(-10px) scale(1.38);
+    filter:drop-shadow(0 5px 7px rgba(217,181,111,.55))
+           drop-shadow(0 0 13px rgba(217,181,111,.42));
+  }
+  .nav button:active,.nav button.tap-pop{transform:none!important;}
+}
+
+/* Consistent layered depth across dashboard tiles and content cards. */
+.kpi,.panel,.welcome,.secure,.quick button,.activity-empty,
+.date-chip,.outline-btn,.iconbtn,.profile,.gold-btn,.welcome-badge{
+  box-shadow:0 9px 22px rgba(0,0,0,.24),
+             0 2px 5px rgba(0,0,0,.18),
+             inset 0 1px 0 rgba(255,255,255,.045);
+}
+.kpi,.panel,.welcome,.secure,.quick button{
+  transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease;
+}
+.kpi:hover,.panel:hover,.secure:hover,.quick button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 16px 32px rgba(0,0,0,.34),
+             0 4px 10px rgba(0,0,0,.2),
+             inset 0 1px 0 rgba(255,255,255,.055);
+  border-color:rgba(217,181,111,.22);
+}
+.welcome{
+  box-shadow:0 15px 34px rgba(0,0,0,.32),
+             0 3px 9px rgba(0,0,0,.2),
+             inset 0 1px 0 rgba(255,255,255,.07);
+}
+@media(max-width:700px){
+  .kpi,.panel,.welcome,.secure,.quick button,.activity-empty{
+    box-shadow:0 10px 24px rgba(0,0,0,.29),
+               0 2px 6px rgba(0,0,0,.2),
+               inset 0 1px 0 rgba(255,255,255,.045);
+  }
+  .kpi:hover,.panel:hover,.secure:hover,.quick button:hover{transform:none;}
+}
+@media(prefers-reduced-motion:reduce){
+ .nav button .ico,.kpi,.panel,.welcome,.secure,.quick button{transition:none!important;}
 }
 
 
-.service-card img,.vehicle-card img{width:100%;height:auto;aspect-ratio:16/9;min-height:210px;max-height:300px;object-fit:cover;object-position:center;display:block}
-.service-card{overflow:hidden}
-.rtl{direction:rtl;text-align:right}
-.rtl .service-card,.rtl .vehicle-card{text-align:right}
-.rtl .nav{direction:rtl}
-
-
-/* Luxury image treatment: consistent frames, clean crops, crisp rendering */
-.hero-image{overflow:hidden}
-.hero-image img{width:100%;height:100%;object-fit:cover;object-position:center center}
-.service-card img,.vehicle-card img{width:100%;aspect-ratio:16/9;height:auto;min-height:210px;max-height:300px;object-fit:cover;object-position:center;display:block}
-.service-card,.vehicle-card{overflow:hidden}
-
-
-
-.brand{display:flex;align-items:center;gap:11px}.brand-logo{display:block;width:178px;height:66px;max-width:34vw;object-fit:contain}.brand-mark{width:54px;height:46px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:12px;color:var(--gold2);font:25px Georgia,serif;letter-spacing:-2px;text-shadow:0 0 12px #d8aa5566}.brand-name{font:16px Georgia,serif;letter-spacing:1px;color:var(--gold2)}.brand-name small{display:block;font:9px Arial,sans-serif;letter-spacing:2px;color:#c9c1b1;margin-top:4px}.nav a{background:transparent!important;color:#eee9df!important}.nav a:hover,.nav a[aria-current="page"]{background:linear-gradient(135deg,#ffe5ad,#d49a37)!important;color:#17120a!important}.nav .nav-quote{margin-left:auto;border:1px solid var(--gold)!important;color:var(--gold2)!important;background:transparent!important}.footer-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}.footer-links a:hover{color:var(--gold2)}.page-hero{padding:66px 5%;text-align:center;background:linear-gradient(110deg,#090c11,#17130c 55%,#090c11);border-bottom:1px solid var(--line)}.page-hero h1{font:clamp(34px,5vw,52px) Georgia,serif;color:var(--gold2);margin:12px 0}.page-hero p{max-width:760px;margin:0 auto;color:#d0d4d8;line-height:1.8;font-size:14px}.detail-layout{max-width:1100px;margin:auto;padding:55px 5%;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.detail-layout img{width:100%;border-radius:22px;border:1px solid var(--line);object-fit:cover;max-height:390px}.detail-layout h2{font:32px Georgia,serif;color:var(--gold2)}.detail-layout p,.detail-layout li{color:var(--muted);font-size:14px;line-height:1.8}.info-panel{max-width:1000px;margin:35px auto;padding:28px 5%;border:1px solid var(--line);border-radius:24px;background:var(--panel)}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.contact-tile{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}.contact-tile h3{font:21px Georgia,serif;color:var(--gold2)}.contact-tile p{font-size:13px;line-height:1.7;color:var(--muted)}.form-status{margin-top:12px;color:var(--gold2);font-size:13px;line-height:1.6}.brand:hover,.footer-links a:hover{opacity:.85}body.light .brand-name{color:#80602b}body.light .brand-name small{color:#53606c}body.light .page-hero{background:#e8e0d3}body.light .page-hero p{color:#46515c}body.light .contact-tile{background:#fff}body.light .contact-tile p{color:#53606c}
-@media(max-width:600px){.brand-logo{width:118px;height:55px;max-width:34vw}.topbar{gap:5px}.tools{gap:4px}.nav .nav-quote{margin:4px auto 0}.detail-layout{grid-template-columns:1fr;padding:38px 5%}.contact-grid{grid-template-columns:1fr}.page-hero{padding:45px 6%}.footer-links{width:100%}}
-
-/* Final mobile navigation + light-theme contrast refinement */
-body.light{
-  --gold:#98691e;
-  --gold2:#805313;
+/* ================= LVS V7 ================= */
+.login-screen{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 0%,#7a592533,transparent 42%),radial-gradient(ellipse at 0% 100%,#31517a20,transparent 35%),#080b10;transition:opacity .28s,visibility .28s}
+.login-screen.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.login-card{width:min(100%,430px);padding:34px 32px 27px;border:1px solid rgba(217,181,111,.25);border-radius:25px;background:linear-gradient(145deg,rgba(25,32,43,.97),rgba(12,17,25,.98));box-shadow:0 28px 80px rgba(0,0,0,.58),inset 0 1px 0 rgba(255,255,255,.07);text-align:center}
+.login-logo{width:150px;height:100px;object-fit:contain;margin:0 auto 15px;display:block}
+.login-card h1{font:700 30px Manrope;margin:9px 0 7px;letter-spacing:-1px}
+.login-sub{color:#9aa5b4;font-size:12px;margin:0 0 25px}
+.login-card form{text-align:left;display:grid;gap:9px}
+.login-card label{font-size:10px;color:#c4ccd7;margin-top:5px}
+.login-card input{width:100%;border:1px solid rgba(255,255,255,.13);border-radius:11px;padding:13px 14px;background:#090e16;color:#f4f5f7;outline:none;font:12px var(--font-ui)}
+.login-card input:focus{border-color:#d9b56f;box-shadow:0 0 0 3px rgba(217,181,111,.1)}
+.login-submit{width:100%;margin-top:10px;padding:14px;font-size:11px}
+.login-submit span{float:right;font-size:16px}
+.login-error{min-height:12px;margin:0;color:#ff8290;font-size:10px}
+.login-warning{margin-top:18px;padding:12px;border:1px solid rgba(217,181,111,.17);border-radius:11px;background:rgba(217,181,111,.06);color:#aab3c0;font-size:9px;line-height:1.6;text-align:left}
+.login-warning b{color:#e7ca91}
+.login-foot{position:absolute;bottom:18px;color:#687486;font-size:8px;letter-spacing:2px}
+.app{display:none}.app.ready{display:grid}
+.theme-toggle{font-size:17px;color:var(--gold2)}
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.access-pill{font-size:8px;color:var(--gold2);border:1px solid #d9b56f44;border-radius:20px;padding:6px 9px}
+.access-row{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid var(--stroke);font-size:10px;color:var(--muted)}
+.access-row b{color:var(--text);font-size:9px;text-align:right}
+.access-row .not-ready{color:#d5a66b}
+.logout-btn{margin-top:17px}
+.security-list{padding-left:18px;color:var(--muted);font-size:10px;line-height:2.1}
+.notice-v7{margin-top:13px;padding:13px 15px;border:1px solid rgba(217,181,111,.18);border-radius:12px;background:rgba(217,181,111,.055);color:var(--muted);font-size:10px;line-height:1.65}
+@media(max-width:700px){.login-card{padding:28px 22px 22px}.login-logo{width:130px;height:86px}.access-grid{grid-template-columns:1fr}.nav button:nth-child(4),.nav button:nth-child(6){display:flex!important}.nav button{font-size:7px!important}.nav button .ico svg{width:19px;height:19px}}
+/* Light mode palette and component surfaces */
+:root[data-theme="light"]{--bg:#eef1f5;--panel:#ffffff;--panel2:#f7f8fa;--stroke:rgba(28,39,55,.13);--text:#202a38;--muted:#687587;--gold:#a77b35;--gold2:#8a6327;--green:#16875d;--blue:#3976c8;--purple:#7957bd;--red:#c44f60}
+:root[data-theme="light"] body{background:radial-gradient(ellipse at 80% -10%,#d9bd8b55,transparent 35%),radial-gradient(ellipse at 0% 45%,#b8cce613,transparent 32%),var(--bg);color:var(--text)}
+:root[data-theme="light"] aside{background:rgba(255,255,255,.9);border-color:var(--stroke)}
+:root[data-theme="light"] .nav button{color:#586678}
+:root[data-theme="light"] .nav button:hover{background:#17243a0b;color:#17243a}
+:root[data-theme="light"] .nav button.active{color:#8b6428;background:linear-gradient(100deg,#d9b56f30,#d9b56f0c);border-color:#b88b4838}
+:root[data-theme="light"] .secure,:root[data-theme="light"] .panel,:root[data-theme="light"] .kpi{background:linear-gradient(145deg,#fff,#f5f7fa);border-color:rgba(28,39,55,.12)}
+:root[data-theme="light"] .welcome{background:linear-gradient(105deg,#f3e8d2 0%,#e8edf4 54%,#e1e8f1 100%);border-color:#c8a96b66}
+:root[data-theme="light"] .welcome p,:root[data-theme="light"] .welcome h2{color:#263244}
+:root[data-theme="light"] .welcome:after{color:#98743b12}
+:root[data-theme="light"] .topbar .crumb b{color:#263244}
+:root[data-theme="light"] .date-chip,:root[data-theme="light"] .outline-btn,:root[data-theme="light"] .iconbtn,:root[data-theme="light"] .profile{background:#ffffff;border-color:var(--stroke);color:#435064}
+:root[data-theme="light"] .kpi-top,:root[data-theme="light"] .kpi-foot,:root[data-theme="light"] .section-title span,:root[data-theme="light"] .panel-head p{color:#687587}
+:root[data-theme="light"] .kpi-value,:root[data-theme="light"] .panel-head h3,:root[data-theme="light"] .section-title h3{color:#202a38}
+:root[data-theme="light"] .quick button{background:linear-gradient(145deg,#fff,#f3f5f8);color:#293548;border-color:var(--stroke)}
+:root[data-theme="light"] .activity-empty{border-color:#cbd3df;color:#687587}
+:root[data-theme="light"] .activity-empty b{color:#293548}
+:root[data-theme="light"] .periods{background:#edf0f4;border-color:var(--stroke)}
+:root[data-theme="light"] .periods button{color:#687587}
+:root[data-theme="light"] .periods button.active{background:#d9b56f35;color:#815c23}
+:root[data-theme="light"] .donut:before{background:#fff}
+:root[data-theme="light"] .legend div{color:#4d5a6c}
+:root[data-theme="light"] .chart-grid{stroke:#1e2a3a18}
+:root[data-theme="light"] .chart-line{stroke:#ad813e}
+:root[data-theme="light"] .chart-point{fill:#d4aa62;stroke:#fff}
+:root[data-theme="light"] .chart-area{fill:rgba(217,181,111,.18)}
+:root[data-theme="light"] .chart-labels,:root[data-theme="light"] .disclaimer{color:#788496}
+:root[data-theme="light"] .nav button .ico{color:#657286}
+:root[data-theme="light"] .nav button.active .ico{color:#946c2c}
+:root[data-theme="light"] .login-screen{background:radial-gradient(ellipse at 50% 0%,#e4d2ae,transparent 42%),#edf1f6}
+:root[data-theme="light"] .login-card{background:linear-gradient(145deg,#fff,#f5f7fa);border-color:#c8a96b88;box-shadow:0 28px 80px rgba(35,45,60,.2)}
+:root[data-theme="light"] .login-card h1{color:#202a38}
+:root[data-theme="light"] .login-sub,:root[data-theme="light"] .login-card label{color:#657286}
+:root[data-theme="light"] .login-card input{background:#fff;color:#202a38;border-color:#cbd3df}
+:root[data-theme="light"] .login-warning{color:#687587}
+:root[data-theme="light"] .login-foot{color:#687587}
+:root[data-theme="light"] .access-row{color:#687587}
+:root[data-theme="light"] .access-row b{color:#202a38}
+:root[data-theme="light"] .security-list{color:#687587}
+:root[data-theme="light"] .notice-v7{color:#687587;background:#fff9ed}
+@media(max-width:700px){
+ :root[data-theme="light"] aside{background:rgba(255,255,255,.84);border-color:rgba(145,112,57,.2);box-shadow:0 17px 42px rgba(35,45,60,.16),inset 0 1px 0 rgba(255,255,255,.8)}
+ :root[data-theme="light"] .nav button{color:#667386}
+ :root[data-theme="light"] .nav button.active,:root[data-theme="light"] .nav button.active>span:last-child{color:#8a6327!important}
 }
-body.light .eyebrow,
-body.light .hero h1 em,
-body.light .trust-icon,
-body.light footer strong,
-body.light .section-title,
-body.light .card-content h3,
-body.light .process-card h3,
-body.light .quote-box h3,
-body.light .detail-layout h2,
-body.light .contact-tile h3,
-body.light .faq summary{
-  color:#805313!important;
-}
-body.light .button.outline,
-body.light .text-link,
-body.light .nav .nav-quote{
-  color:#70490f!important;
-}
-body.light .trust-item,
-body.light footer,
-body.light .page-hero h1{
-  color:#28313a;
-}
-@media(max-width:600px){
-  .site-header{padding-left:3%;padding-right:3%}
+@media(prefers-reduced-motion:reduce){.login-screen{transition:none}}
+
+
+
+/* ================= LVS V8 — iPhone responsive correction ================= */
+.nav-label-short{display:none}
+@media(max-width:700px){
+  html,body{width:100%;max-width:100%;overflow-x:hidden}
+  body{overscroll-behavior-x:none}
+  .app{
+    display:block!important;
+    width:100%;max-width:100%;min-width:0;
+    box-sizing:border-box;
+    padding:0 14px calc(104px + env(safe-area-inset-bottom))!important;
+    overflow-x:clip;
+  }
+  main,main.content,.content,.page,.page.active{min-width:0;max-width:100%;}
+  .section-title{
+    display:flex!important;flex-direction:column!important;
+    align-items:flex-start!important;justify-content:flex-start!important;
+    gap:4px!important;margin:20px 0 11px!important;
+    min-width:0;
+  }
+  .section-title h3{font-size:14px!important;line-height:1.3}
+  .section-title span{
+    display:block;max-width:100%;font-size:9px!important;
+    line-height:1.45;white-space:normal!important;
+  }
+  .kpis{
+    display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:9px!important;width:100%;min-width:0;
+  }
+  .kpi{min-width:0!important;width:auto;box-sizing:border-box;padding:12px 10px!important;}
+  .kpi-top{gap:5px;min-width:0;line-height:1.35;}
+  .kpi-top{font-size:9px!important;}
+  .kpi-value{font-size:clamp(19px,5.8vw,23px)!important;letter-spacing:-.8px!important;white-space:nowrap;}
+  .kpi-foot,.kpi-note{font-size:8px!important;line-height:1.45;overflow-wrap:anywhere}
+  .analytics,.bottom-grid,.access-grid{min-width:0;max-width:100%;}
+  .panel,.welcome,.secure,.quick button{min-width:0;max-width:100%;box-sizing:border-box}
+  .panel-head{min-width:0;gap:8px;flex-wrap:wrap}
+  .panel-head>div{min-width:0;max-width:100%}
+  .chart-wrap{max-width:100%;overflow:hidden}
+  aside{
+    display:block!important;position:fixed!important;
+    left:8px!important;right:8px!important;
+    bottom:calc(8px + env(safe-area-inset-bottom))!important;
+    top:auto!important;width:auto!important;height:70px!important;
+    box-sizing:border-box;padding:5px 4px!important;
+    border:1px solid rgba(217,181,111,.26)!important;
+    border-radius:21px!important;
+    background:rgba(13,18,26,.94)!important;
+    backdrop-filter:blur(24px) saturate(150%);
+    -webkit-backdrop-filter:blur(24px) saturate(150%);
+    box-shadow:0 12px 34px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.07);
+    z-index:100!important;overflow:visible!important;
+  }
+  aside .brand,aside .nav-label,aside .side-bottom{display:none!important}
   .nav{
-    display:flex!important;
-    flex-wrap:nowrap!important;
-    justify-content:flex-start!important;
-    align-items:center!important;
-    gap:6px!important;
-    width:100%;
-    max-width:100%;
-    padding:4px 0 9px!important;
-    overflow-x:auto!important;
-    overflow-y:hidden!important;
-    white-space:nowrap!important;
-    -webkit-overflow-scrolling:touch;
-    scrollbar-width:none;
+    display:flex!important;flex-direction:row!important;
+    align-items:stretch!important;justify-content:space-between!important;
+    gap:0!important;width:100%;height:100%;min-width:0;
+    overflow:visible!important;
   }
-  .nav::-webkit-scrollbar{display:none}
-  .nav a,
-  .nav .nav-quote{
-    display:inline-flex!important;
-    flex:0 0 auto!important;
-    align-items:center;
-    justify-content:center;
-    width:auto!important;
-    min-width:0!important;
-    min-height:34px!important;
-    margin:0!important;
-    padding:7px 10px!important;
-    border-radius:10px!important;
-    font-size:9px!important;
-    line-height:1!important;
-    white-space:nowrap!important;
+  .nav button,.nav button.active{
+    display:flex!important;visibility:visible!important;
+    flex:1 1 0!important;min-width:0!important;width:14.2857%!important;
+    max-width:14.2857%;height:100%!important;
+    box-sizing:border-box;flex-direction:column!important;
+    align-items:center!important;justify-content:center!important;
+    gap:4px!important;padding:4px 0!important;margin:0!important;
+    border:0!important;border-radius:12px!important;
+    background:transparent!important;white-space:nowrap!important;
+    overflow:visible!important;font-size:7px!important;
+    transform:none!important;
   }
-  .nav .nav-quote{padding-left:11px!important;padding-right:11px!important}
+  .nav button .ico{
+    display:flex!important;align-items:center;justify-content:center;
+    width:100%;height:22px;font-size:17px!important;
+    line-height:1;color:var(--muted);transform:none!important;
+  }
+  .nav button .ico svg{width:19px!important;height:19px!important;}
+  .nav-label-full{display:none!important}
+  .nav button .nav-label-short{
+    display:block!important;max-width:100%;font-size:7px!important;
+    line-height:1.1!important;letter-spacing:-.1px;
+    overflow:hidden;text-overflow:clip;white-space:nowrap;
+    color:inherit;
+  }
+  .nav button.active{background:rgba(217,181,111,.12)!important;}
+  .nav button.active .ico{color:#e8c987!important;}
+  .nav button.active .nav-label-short{color:#f0d69e!important;}
+  :root[data-theme="light"] aside{background:rgba(250,251,253,.96)!important;}
+  :root[data-theme="light"] .nav button.active{background:rgba(167,123,53,.12)!important;}
+  :root[data-theme="light"] .nav button.active .ico,
+  :root[data-theme="light"] .nav button.active .nav-label-short{color:#8a6327!important;}
 }
+@media(max-width:390px){
+  .app{padding-left:11px;padding-right:11px;}
+  .kpis{gap:7px!important;}
+  .kpi{padding-left:9px!important;padding-right:9px!important;}
+  .nav button .ico svg{width:18px!important;height:18px!important;}
+  .nav button .nav-label-short{font-size:6.7px!important;}
+}
+@media(min-width:701px){.nav-label-short{display:none!important}.nav-label-full{display:inline!important}}
 
-
-/* Scroll-centred luxury navigation — true symmetric carousel */
-.site-header{isolation:isolate}
-.nav{
-  position:relative;display:flex!important;flex-wrap:nowrap!important;
-  justify-content:flex-start!important;align-items:center;gap:12px;
-  width:100%;max-width:100%;min-width:0;
-  overflow-x:auto!important;overflow-y:hidden!important;
-  white-space:nowrap;scrollbar-width:none;
-  -webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
-  scroll-behavior:smooth;scroll-snap-type:x mandatory;
-  padding:9px 0 14px!important;
-}
-.nav::-webkit-scrollbar{display:none}
-.nav a,.nav .nav-quote{
-  display:inline-flex!important;flex:0 0 auto!important;
-  align-items:center;justify-content:center;
-  transform:scale(.88);opacity:.38;filter:blur(1.7px);
-  transition:transform .48s cubic-bezier(.2,.75,.25,1),opacity .38s ease,filter .38s ease,background .3s ease,box-shadow .3s ease;
-  will-change:transform,opacity,filter;scroll-snap-align:center;
-}
-.nav a.nav-focus{
-  transform:scale(1.06);opacity:1;filter:blur(0);position:relative;z-index:2;
-  background:linear-gradient(135deg,#ffe5ad,#d49a37)!important;color:#17120a!important;
-  box-shadow:0 7px 18px rgba(216,170,85,.22);font-weight:700;
-}
-.nav a.nav-near{transform:scale(.96);opacity:.68;filter:blur(.65px)}
-.nav a.nav-far{transform:scale(.84);opacity:.27;filter:blur(2.2px)}
-.nav .nav-quote{margin-left:0!important;border:1px solid var(--gold)!important}
-@media(max-width:600px){
- .site-header{padding-left:3%;padding-right:3%}
- .nav{gap:12px!important;padding-top:8px!important;padding-bottom:12px!important}
- .nav a,.nav .nav-quote{font-size:10px!important;padding:9px 13px!important;min-height:36px!important;border-radius:13px!important}
-}
-@media(prefers-reduced-motion:reduce){.nav,.nav a,.nav .nav-quote{transition:none;scroll-behavior:auto}}
-
-</style></head><body><header class="site-header"><div class="topbar"><a class="brand" href="index.html" aria-label="LIMO VIP SERVICES - Accueil"><img class="brand-logo" src="Logo LVS de luxe – Limo VIP Services.png" alt="Logo officiel LIMO VIP SERVICES"></a><div class="tools"><select aria-label="Language" class="language" id="language"><option value="fr">🇫🇷 FR</option><option value="en">🇬🇧 EN</option><option value="ar">عربي</option><option value="de">🇩🇪 DE</option><option value="it">🇮🇹 IT</option><option value="es">🇪🇸 ES</option></select><button class="theme-button" id="themeToggle" type="button" aria-label="Changer le thème">☾ Mode sombre</button></div></div><nav class="nav" aria-label="Navigation principale"><a href="index.html">⌂ Accueil</a><a href="services.html">Nos Services</a><a href="fleet.html">Notre Flotte</a><a href="process.html">Comment ça marche</a><a href="about.html">À propos</a><a href="contact.html">Contact</a><a class="nav-quote" href="reservation.html">Réserver / Devis</a></nav></header><main><section class="hero" id="home">
-<div class="hero-copy"><div class="eyebrow">LIMO VIP SERVICES</div>
-<h1>Chauffeur privé<br/><em>Voyages longue distance</em><br/><em>Mobilité professionnelle</em></h1>
-<p>Voyagez en toute sérénité avec une expérience de transport haut de gamme, confortable et personnalisée, selon votre itinéraire en Europe.</p>
-<div class="actions"><a class="button" href="reservation.html">➤ Demander un devis</a><a class="button outline" href="services.html">Découvrir nos services</a></div>
+</style></head><body>
+<div class="login-screen" id="loginScreen" aria-labelledby="loginTitle">
+  <div class="login-card">
+    <img src="logo-lvs.png" alt="LIMO VIP SERVICE" class="login-logo">
+    <div class="eyebrow">LUXURY · TRUST · CONNECTIONS</div>
+    <h1 id="loginTitle">Espace privé</h1>
+    <p class="login-sub">Connectez-vous pour accéder à votre centre de gestion.</p>
+    <form id="demoLoginForm">
+      <label for="loginEmail">Adresse e-mail</label>
+      <input id="loginEmail" type="email" autocomplete="username" placeholder="admin@exemple.com" required>
+      <label for="loginPassword">Mot de passe</label>
+      <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Votre mot de passe" required>
+      <button class="gold-btn login-submit" type="submit">Accéder au Dashboard <span>→</span></button>
+      <p class="login-error" id="loginError" role="alert"></p>
+    </form>
+    <div class="login-warning"><b>Mode démonstration</b><br>Cette porte d’entrée est uniquement côté navigateur. Elle ne protège pas les données et n’est pas une authentification réelle. Ne saisissez aucun mot de passe personnel.</div>
+  </div>
+  <div class="login-foot">LIMO VIP SERVICE · EXECUTIVE CONTROL</div>
 </div>
-<div class="hero-image"><img alt="Voiture de luxe dans une ville européenne" src="hero-paris-luxury.jpg"/></div>
-</section><div class="trust-strip">
-<div class="trust-item"><span class="trust-icon">◇</span><span>Confort<br/>Premium</span></div>
-<div class="trust-item"><span class="trust-icon">◷</span><span>Ponctualité<br/>&amp; organisation</span></div>
-<div class="trust-item"><span class="trust-icon">✧</span><span>Service<br/>personnalisé</span></div>
-<div class="trust-item"><span class="trust-icon">◎</span><span>Trajets<br/>sur mesure</span></div>
-<div class="trust-item"><span class="trust-icon">☆</span><span>Qualité<br/>de service</span></div>
-</div><section class="section"><h2 class="section-title">L’exigence du transport VIP</h2><p class="section-lead">Un accompagnement élégant pour vos déplacements privés, professionnels et longue distance.</p><div class="actions" style="justify-content:center"><a class="button" href="services.html">Découvrir nos services</a><a class="button outline" href="fleet.html">Voir notre flotte</a></div></section></main><footer><div><strong>LIMO VIP SERVICES</strong><br>Luxury. Trust. Connections.</div><div class="footer-links"><a href="services.html">Services</a><a href="fleet.html">Flotte</a><a href="process.html">Comment ça marche</a><a href="about.html">À propos</a><a href="contact.html">Contact</a><a href="reservation.html">Réservation</a></div><div>© <span class="year"></span> LIMO VIP SERVICES</div></footer><script>
-const toggle=document.getElementById('themeToggle');
-function setTheme(light){document.body.classList.toggle('light',light);toggle.textContent=light?'☀ Mode clair':'☾ Mode sombre';try{localStorage.setItem('limo-theme',light?'light':'dark')}catch(e){}}
-try{setTheme(localStorage.getItem('limo-theme')==='light')}catch(e){setTheme(false)}
-toggle?.addEventListener('click',()=>setTheme(!document.body.classList.contains('light')));
-document.querySelectorAll('.year').forEach(x=>x.textContent=new Date().getFullYear());
-// Quote form: validate and prepare a real message. A business contact number must be configured before WhatsApp delivery can be enabled.
-const form=document.getElementById('quoteForm');
-form?.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const message=['LIMO VIP SERVICES — Demande de devis',`Départ: ${d.get('from')}`,`Destination: ${d.get('to')}`,`Date: ${d.get('date')}`,`Passagers: ${d.get('passengers')}`,`Véhicule: ${d.get('vehicle')}`,`Nom: ${d.get('name')}`,`Email: ${d.get('email')}`,`Téléphone: ${d.get('phone')}`,`Détails: ${d.get('details')||'—'}`].join('\n');const box=document.getElementById('formStatus');box.textContent='Votre demande est vérifiée et prête. Pour activer son envoi direct, il faut encore configurer le numéro WhatsApp ou l’adresse e-mail officielle de LIMO VIP SERVICES.';const preview=document.getElementById('requestPreview');if(preview){preview.value=message;preview.hidden=false;}});
-const translations = {"en": {"☾ Mode sombre": "☾ Dark mode", "☀ Mode clair": "☀ Light mode", "⌂ Accueil": "⌂ Home", "Nos Services": "Our Services", "Notre Flotte": "Our Fleet", "Comment ça marche": "How it works", "Contact": "Contact", "Chauffeur privé": "Private chauffeur", "Voyages longue distance": "Long-distance travel", "Mobilité professionnelle": "Business mobility", "Voyagez en toute sérénité avec une expérience de transport haut de gamme, confortable et personnalisée, selon votre itinéraire en Europe.": "Travel with peace of mind through a premium, comfortable and personalised transport experience across Europe.", "Découvrir nos services": "Explore our services", "Confort": "Comfort", "Ponctualité": "Punctuality", "Des déplacements élégants, confortables et organisés selon vos besoins.": "Elegant, comfortable journeys arranged around your needs.", "Transferts aéroport, gares, hôtels et déplacements privés avec chauffeur.": "Airport, train station, hotel and private chauffeur transfers.", "Trajets interurbains et transfrontaliers dans le confort, selon disponibilité.": "Comfortable intercity and cross-border journeys, subject to availability.", "Transport pour rendez-vous, événements et déplacements d’affaires.": "Transport for meetings, events and business trips.", "Une expérience raffinée pour vos invités et occasions spéciales.": "A refined experience for your guests and special occasions.", "En savoir plus →": "Learn more →", "Notre sélection de véhicules": "Our vehicle selection", "Choisissez la catégorie qui correspond à votre trajet. Le véhicule exact est confirmé selon les disponibilités.": "Choose the category that suits your journey. The exact vehicle is confirmed subject to availability.", "Élégance et confort pour vos trajets privés.": "Elegance and comfort for private journeys.", "Un cadre adapté aux déplacements professionnels.": "A refined setting for business travel.", "Espace et confort pour vos voyages.": "Space and comfort for your journeys.", "Une touche distinctive pour vos occasions.": "A distinctive touch for special occasions.", "Demander un devis": "Request a quote", "Comment ça marche ?": "How does it work?", "Une demande simple, puis une proposition adaptée à votre itinéraire.": "A simple request followed by a proposal tailored to your route.", "Décrivez votre trajet": "Describe your journey", "Recevez votre devis": "Receive your quote", "Confirmez votre voyage": "Confirm your journey", "Complétez les informations pour préparer votre demande.": "Complete the details to prepare your request.", "Ville et pays de départ *": "Departure city and country *", "Ville et pays de destination *": "Destination city and country *", "Date du voyage *": "Travel date *", "Passagers": "Passengers", "Catégorie souhaitée": "Preferred category", "Nom complet *": "Full name *", "E-mail *": "Email *", "Téléphone *": "Phone *", "Détails complémentaires (facultatif)": "Additional details (optional)", "Préparer ma demande →": "Prepare my request →", "Questions fréquentes": "Frequently asked questions", "Quelques informations utiles avant votre demande.": "Useful information before you submit your request.", "Le service est-il disponible dans toute l’Europe ?": "Is the service available throughout Europe?", "Les tarifs sont-ils affichés immédiatement ?": "Are prices displayed immediately?", "La réservation est-elle immédiate ?": "Is the booking immediate?"}, "ar": {"☾ Mode sombre": "☾ الوضع الداكن", "☀ Mode clair": "☀ الوضع الفاتح", "⌂ Accueil": "⌂ الرئيسية", "Nos Services": "خدماتنا", "Notre Flotte": "أسطولنا", "Comment ça marche": "كيف تعمل الخدمة", "Contact": "اتصل بنا", "Chauffeur privé": "سائق خاص", "Voyages longue distance": "رحلات طويلة المسافة", "Mobilité professionnelle": "تنقّل مهني", "Voyagez en toute sérénité avec une expérience de transport haut de gamme, confortable et personnalisée, selon votre itinéraire en Europe.": "تنقّل براحة واطمئنان مع خدمة نقل راقية ومريحة ومخصّصة حسب مسارك في أوروبا.", "Découvrir nos services": "اكتشف خدماتنا", "Confort": "الراحة", "Ponctualité": "الالتزام بالمواعيد", "Des déplacements élégants, confortables et organisés selon vos besoins.": "تنقّلات راقية ومريحة ومنظّمة حسب احتياجاتك.", "Transferts aéroport, gares, hôtels et déplacements privés avec chauffeur.": "تنقّلات من وإلى المطارات والمحطات والفنادق مع سائق خاص.", "Trajets interurbains et transfrontaliers dans le confort, selon disponibilité.": "رحلات بين المدن وعبر الحدود بكل راحة، حسب التوفّر.", "Transport pour rendez-vous, événements et déplacements d’affaires.": "نقل للمواعيد والفعاليات والتنقّلات المهنية.", "Une expérience raffinée pour vos invités et occasions spéciales.": "تجربة راقية لضيوفك ومناسباتك الخاصة.", "En savoir plus →": "اعرف المزيد ←", "Notre sélection de véhicules": "اختيارنا من السيارات", "Choisissez la catégorie qui correspond à votre trajet. Le véhicule exact est confirmé selon les disponibilités.": "اختر فئة السيارة المناسبة لرحلتك. يتم تأكيد السيارة حسب التوفّر.", "Élégance et confort pour vos trajets privés.": "أناقة وراحة لتنقّلاتك الخاصة.", "Un cadre adapté aux déplacements professionnels.": "راحة مناسبة لتنقّلات الأعمال.", "Espace et confort pour vos voyages.": "مساحة وراحة لرحلاتك.", "Une touche distinctive pour vos occasions.": "لمسة مميّزة لمناسباتك.", "Demander un devis": "اطلب عرض سعر", "Comment ça marche ?": "كيف تعمل الخدمة؟", "Une demande simple, puis une proposition adaptée à votre itinéraire.": "أرسل طلبك وسنقترح عليك حلاً مناسباً لمسارك.", "Décrivez votre trajet": "حدّد مسارك", "Recevez votre devis": "استلم عرض السعر", "Confirmez votre voyage": "أكّد رحلتك", "Complétez les informations pour préparer votre demande.": "أكمل المعلومات لإعداد طلبك.", "Ville et pays de départ *": "مدينة وبلد الانطلاق *", "Ville et pays de destination *": "مدينة وبلد الوصول *", "Date du voyage *": "تاريخ الرحلة *", "Passagers": "عدد المسافرين", "Catégorie souhaitée": "فئة السيارة المطلوبة", "Nom complet *": "الاسم الكامل *", "E-mail *": "البريد الإلكتروني *", "Téléphone *": "الهاتف *", "Détails complémentaires (facultatif)": "تفاصيل إضافية (اختياري)", "Préparer ma demande →": "إرسال الطلب ←", "Questions fréquentes": "أسئلة شائعة", "Quelques informations utiles avant votre demande.": "معلومات مفيدة قبل إرسال طلبك.", "Le service est-il disponible dans toute l’Europe ?": "هل الخدمة متاحة في كامل أوروبا؟", "Les tarifs sont-ils affichés immédiatement ?": "هل تظهر الأسعار مباشرة؟", "La réservation est-elle immédiate ?": "هل يتم الحجز مباشرة؟"}, "de": {"☾ Mode sombre": "☾ Dunkelmodus", "⌂ Accueil": "⌂ Startseite", "Nos Services": "Unsere Services", "Notre Flotte": "Unsere Flotte", "Comment ça marche": "So funktioniert's", "Chauffeur privé": "Privatchauffeur", "Voyages longue distance": "Fernfahrten", "Mobilité professionnelle": "Geschäftliche Mobilität", "Découvrir nos services": "Services entdecken", "En savoir plus →": "Mehr erfahren →", "Demander un devis": "Angebot anfordern", "Notre sélection de véhicules": "Unsere Fahrzeugauswahl", "Questions fréquentes": "Häufige Fragen"}, "it": {"☾ Mode sombre": "☾ Modalità scura", "⌂ Accueil": "⌂ Home", "Nos Services": "I nostri servizi", "Notre Flotte": "La nostra flotta", "Comment ça marche": "Come funziona", "Chauffeur privé": "Autista privato", "Voyages longue distance": "Viaggi a lunga distanza", "Mobilité professionnelle": "Mobilità professionale", "Découvrir nos services": "Scopri i servizi", "En savoir plus →": "Scopri di più →", "Demander un devis": "Richiedi un preventivo", "Notre sélection de véhicules": "La nostra selezione di veicoli", "Questions fréquentes": "Domande frequenti"}, "es": {"☾ Mode sombre": "☾ Modo oscuro", "⌂ Accueil": "⌂ Inicio", "Nos Services": "Nuestros servicios", "Notre Flotte": "Nuestra flota", "Comment ça marche": "Cómo funciona", "Chauffeur privé": "Chófer privado", "Voyages longue distance": "Viajes de larga distancia", "Mobilité professionnelle": "Movilidad profesional", "Découvrir nos services": "Descubrir servicios", "En savoir plus →": "Más información →", "Demander un devis": "Solicitar presupuesto", "Notre sélection de véhicules": "Nuestra selección de vehículos", "Questions fréquentes": "Preguntas frecuentes"}};
-const originalText = new Map();
-function translatePage(lang){
- const dict=translations[lang]||{};
- document.querySelectorAll('body *').forEach(el=>{
-  if(el.children.length===0){
-   if(!originalText.has(el)) originalText.set(el,el.textContent.trim());
-   const base=originalText.get(el);
-   if(lang==='fr') el.textContent=base;
-   else if(dict[base]!==undefined) el.textContent=dict[base];
-  }
- });
- document.documentElement.lang=lang;
- document.documentElement.dir=lang==='ar'?'rtl':'ltr';
- document.body.classList.toggle('rtl',lang==='ar');
- const toggle=document.getElementById('themeToggle');
- if(toggle && lang!=='fr'){
-  const light=document.body.classList.contains('light');
-  const labels={en:light?'☀ Light mode':'☾ Dark mode',ar:light?'☀ الوضع الفاتح':'☾ الوضع الداكن',de:light?'☀ Heller Modus':'☾ Dunkelmodus',it:light?'☀ Modalità chiara':'☾ Modalità scura',es:light?'☀ Modo claro':'☾ Modo oscuro'};
-  toggle.textContent=labels[lang]||toggle.textContent;
- }
-}
-document.getElementById('language').addEventListener('change',e=>translatePage(e.target.value));
-translatePage(document.getElementById('language').value||'fr');
-</script>
-<style id="limo-ui-polish">
-/* Consistent tactile controls: rounded rectangles, depth and clear pressed feedback */
-:root{--control-radius:12px;--control-shadow:0 5px 0 rgba(91,61,20,.48),0 9px 18px rgba(0,0,0,.22)}
-.button,.text-link,.nav a,.theme-button,.language,button,input[type=submit]{border-radius:var(--control-radius)!important;transition:transform .16s ease,box-shadow .16s ease,background-color .16s ease,color .16s ease,border-color .16s ease;box-shadow:var(--control-shadow)}
-.nav a{border:1px solid rgba(216,170,85,.55)!important;background:linear-gradient(180deg,#202630,#11151c)!important;color:#f7e7c6!important;padding:10px 15px!important;box-shadow:0 3px 0 #050608,0 6px 12px #0007!important}
-.nav a:hover,.nav a[aria-current="page"]{background:linear-gradient(135deg,#ffe5ad,#d49a37)!important;color:#17120a!important;transform:translateY(-2px)}
-.nav .nav-quote{margin-left:auto;border:1px solid var(--gold)!important;color:var(--gold2)!important}
-.button,.text-link{position:relative;transform:translateY(0);box-shadow:0 4px 0 #8d6428,0 8px 16px rgba(0,0,0,.22)!important}
-.button.outline{background:linear-gradient(180deg,#252a32,#11151c)!important;color:var(--gold2)!important}
-.text-link{background:linear-gradient(180deg,#202630,#11151c);}
-.button:hover,.text-link:hover{transform:translateY(-2px);filter:brightness(1.08)}
-.button:active,.text-link:active,.nav a:active,.theme-button:active,button:active{transform:translateY(3px) scale(.985)!important;box-shadow:0 1px 0 #8d6428,0 2px 5px rgba(0,0,0,.2)!important;filter:saturate(1.25)}
-.button:focus-visible,.text-link:focus-visible,.nav a:focus-visible,.theme-button:focus-visible,button:focus-visible{outline:3px solid #f2cf8a;outline-offset:3px}
-/* Light theme: dark readable text across all content and controls */
-body.light{color:#19232d!important}
-body.light .nav a{color:#26313c!important;background:linear-gradient(180deg,#fff,#e8e0d3)!important;border-color:#b78a43!important}
-body.light .nav a:hover,body.light .nav a[aria-current="page"]{background:linear-gradient(135deg,#ffe5ad,#d49a37)!important;color:#17120a!important}
-body.light .hero h1,body.light .page-hero h1,body.light .section-title,body.light .quote-copy h2,body.light .card-content h3,body.light .process-card h3,body.light .contact-tile h3,body.light .quote-box h3{color:#76521d!important}
-body.light .hero p,body.light .page-hero p,body.light .section-lead,body.light .card-content p,body.light .process-card p,body.light .quote-copy p,body.light .quote-copy li,body.light .quote-box>p,body.light .detail-layout p,body.light .detail-layout li,body.light .contact-tile p,body.light .faq details p{color:#394653!important}
-body.light .eyebrow,body.light .field label,body.light .faq summary{color:#76521d!important}
-body.light .trust-strip,body.light .trust-item,body.light .contact-tile,body.light .info-panel{color:#26313c!important}
-body.light footer,body.light footer a{color:#35414c!important}
-body.light .button{color:#17120a!important}
-body.light .button.outline,body.light .text-link{background:linear-gradient(180deg,#fff,#e8e0d3)!important;color:#76521d!important;border-color:#b78a43!important}
-body.light .field input,body.light .field select,body.light .field textarea{color:#19232d!important;background:#fff!important;border-color:#aab2bb!important}
-body.light .field input::placeholder,body.light .field textarea::placeholder{color:#66727e!important;opacity:1}
-body.light .form-status{color:#76521d!important}
-body.rtl{direction:rtl}
-body.rtl .nav{direction:rtl}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+<div class="app" id="adminApp">
+<aside><div class="brand"><img src="logo-lvs.png" alt="LVS"><div><b>LIMO VIP SERVICES</b><small>EXECUTIVE CONTROL</small></div></div><div class="nav-label">WORKSPACE</div><nav class="nav"><button class="active" data-page="overview"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-label-full">Dashboard</span><span class="nav-label-short">Accueil</span></button><button data-page="bookings"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 14h3M8 17h6"/></svg></span><span class="nav-label-full">Réservations</span><span class="nav-label-short">Réserv.</span></button><button data-page="clients"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.8 20c.5-3.5 2.7-5.3 6.2-5.3s5.7 1.8 6.2 5.3M16 5.2a3.5 3.5 0 0 1 0 6.6M17 15c2.3.5 3.6 2.1 4.1 5"/></svg></span><span class="nav-label-full">Clients</span><span class="nav-label-short">Clients</span></button><button data-page="drivers"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M4 21c.6-4.2 3.2-6.3 8-6.3s7.4 2.1 8 6.3"/></svg></span><span class="nav-label-full">Chauffeurs &amp; Partenaires</span><span class="nav-label-short">Chauff.</span></button><button data-page="fleet"><span class="ico"><svg viewBox="0 0 24 24"><path d="m3 14 1.8-5.2A2.7 2.7 0 0 1 7.4 7h9.2a2.7 2.7 0 0 1 2.6 1.8L21 14v5h-2v-2H5v2H3zM5 14h14M7 17h.01M17 17h.01"/></svg></span><span class="nav-label-full">Flotte</span><span class="nav-label-short">Flotte</span></button><button data-page="quotes"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6.5c-.8-1.2-2.4-1.8-4.7-1.8-2.5 0-4.2 1.1-4.2 3s1.4 2.7 4.2 3.2 4.5 1.3 4.5 3.5-1.8 3.7-4.8 3.7c-2.2 0-4-.7-5-2"/></svg></span><span class="nav-label-full">Devis &amp; Factures</span><span class="nav-label-short">Devis</span></button><button data-page="access"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg></span><span class="nav-label-full">Accès privé</span><span class="nav-label-short">Accès</span></button></nav><div class="side-bottom"><div class="nav-label">SYSTEM</div><div class="secure"><b><i class="dot"></i>Espace administrateur</b><p>Mode aperçu. La synchronisation des données sera activée après connexion de la base de données.</p></div></div></aside>
+<main><div class="topbar"><div class="mobile-brand"><img src="logo-lvs.png" alt=""><div><b>LIMO VIP SERVICES</b><small>EXECUTIVE CONTROL</small></div></div><div class="crumb">LVS <span> / </span><b id="crumb">Dashboard</b></div><div class="right"><button class="iconbtn theme-toggle" id="themeToggle" aria-label="Activer le mode clair" title="Mode clair">☼</button><button class="iconbtn" aria-label="Notifications">♧</button><div class="profile"><div class="avatar">L</div><span>Administrateur</span></div></div></div>
+<section class="page active" id="overview"><div class="heading"><div><div class="eyebrow">Luxury · Trust · Connections</div><h1>Dashboard</h1><p>Votre activité, en un seul regard.</p></div><div class="head-actions"><div class="date-chip" id="today">—</div><button class="gold-btn" onclick="alert('La connexion des données sera activée dans la prochaine étape.')">＋ Nouveau trajet</button></div></div>
+<div class="welcome"><div class="welcome-copy"><div class="eyebrow">LVS · Executive overview</div><h2>Bienvenue dans votre centre de pilotage.</h2><p>Suivez vos performances, vos réservations et votre activité avec une vision claire et élégante.</p></div><div class="welcome-badge">✦ PREMIUM MANAGEMENT</div></div>
+<div class="section-title"><h3>Performance</h3><span>Indicateurs de démonstration · à connecter</span></div>
+<div class="kpis"><div class="kpi" style="--glow:#d9b56f"><div class="kpi-top">Chiffre d’affaires <span class="kpi-icon">€</span></div><div class="kpi-value">24 850 €</div><div class="kpi-foot"><span class="trend">↗ +12,8%</span> vs période précédente</div><div class="kpi-note">Exemple visuel — pas de données réelles</div></div><div class="kpi" style="--glow:#7caeff"><div class="kpi-top">Réservations <span class="kpi-icon">↗</span></div><div class="kpi-value">186</div><div class="kpi-foot"><span class="trend">↗ +8,4%</span> vs période précédente</div><div class="kpi-note">Exemple visuel — pas de données réelles</div></div><div class="kpi" style="--glow:#b49aff"><div class="kpi-top">Clients actifs <span class="kpi-icon">♙</span></div><div class="kpi-value">128</div><div class="kpi-foot"><span class="trend">↗ +5,2%</span> vs période précédente</div><div class="kpi-note">Exemple visuel — pas de données réelles</div></div><div class="kpi" style="--glow:#56d6a0"><div class="kpi-top">Taux de confirmation <span class="kpi-icon">✓</span></div><div class="kpi-value">92,4%</div><div class="kpi-foot"><span class="trend">↗ +2,1%</span> vs période précédente</div><div class="kpi-note">Exemple visuel — pas de données réelles</div></div></div>
+<div class="analytics"><section class="panel"><div class="panel-head"><div><h3>Évolution du chiffre d’affaires</h3><p>Performance financière · simulation</p></div><div class="periods"><button class="active" data-period="7">7J</button><button data-period="30">30J</button><button data-period="12">12M</button></div></div><div class="chart-summary"><strong id="chartTotal">8 420 €</strong><span>↗ +12,8%</span></div><div class="chart-wrap"><svg viewBox="0 0 700 180" preserveAspectRatio="none" role="img" aria-label="Graphique de chiffre d'affaires"><defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d9b56f" stop-opacity=".28"/><stop offset="1" stop-color="#d9b56f" stop-opacity="0"/></linearGradient></defs><path class="chart-grid" d="M0 25H700 M0 70H700 M0 115H700 M0 160H700"/><path id="chartArea" class="chart-area" d="M0 140 L100 118 L200 130 L300 78 L400 94 L500 52 L600 68 L700 20 L700 180 L0 180Z"/><path id="chartLine" class="chart-line" d="M0 140 L100 118 L200 130 L300 78 L400 94 L500 52 L600 68 L700 20"/><circle id="chartDot" class="chart-point" cx="700" cy="20" r="5"/></svg></div><div class="chart-labels" id="chartLabels"><span>Lun</span><span>Mar</span><span>Mer</span><span>Jeu</span><span>Ven</span><span>Sam</span><span>Dim</span></div></section>
+<section class="panel"><div class="panel-head"><div><h3>Répartition des trajets</h3><p>Par catégorie · simulation</p></div><span class="tag">APERÇU</span></div><div class="donut-area"><div class="donut"><div class="donut-center"><b>186</b><span>TRAJETS</span></div></div><div class="legend"><div><i style="background:#d9b56f"></i>Berline VIP <b>42%</b></div><div><i style="background:#7caeff"></i>Business <b>29%</b></div><div><i style="background:#b49aff"></i>SUV <b>17%</b></div><div><i style="background:#56d6a0"></i>Sport <b>12%</b></div></div></div></section></div>
+<div class="bottom-grid"><section class="panel"><div class="panel-head"><div><h3>Dernières réservations</h3><p>Suivi des demandes récentes</p></div><span class="tag">À CONNECTER</span></div><div class="activity-empty"><b>Aucune réservation synchronisée</b>Les demandes de votre site apparaîtront ici après la connexion de la base de données.</div></section><section class="panel"><div class="panel-head"><div><h3>Accès rapides</h3><p>Vos outils essentiels</p></div></div><div class="quick"><button data-page="bookings"><span>＋</span>Réservations</button><button data-page="clients"><span>♙</span>Clients</button><button data-page="drivers"><span>♧</span>Chauffeurs</button><button data-page="quotes"><span>€</span>Devis & factures</button></div></section></div><p class="disclaimer">Les chiffres et graphiques affichés sont des données fictives de démonstration pour illustrer le futur tableau de bord. Ils ne représentent pas l’activité réelle de LIMO VIP SERVICES.</p></section>
+<section class="page" id="bookings"><div class="heading"><div><div class="eyebrow">Operations</div><h1>Réservations</h1><p>Centralisez les demandes et suivez chaque trajet.</p></div></div><div class="panel"><div class="activity-empty"><b>Module à connecter</b>Les réservations du site seront synchronisées ici après configuration de la base de données.</div></div></section>
+<section class="page" id="clients"><div class="heading"><div><div class="eyebrow">Customer relations</div><h1>Clients</h1><p>Informations et historique de vos clients.</p></div></div><div class="panel"><div class="activity-empty"><b>Module à connecter</b>Les fiches clients apparaîtront après activation de la base de données.</div></div></section>
+<section class="page" id="drivers"><div class="heading"><div><div class="eyebrow">Team & partners</div><h1>Chauffeurs &amp; Partenaires</h1><p>Gérez votre réseau de chauffeurs et partenaires.</p></div></div><div class="panel"><div class="activity-empty"><b>Module à configurer</b>Ajoutez et gérez vos partenaires dans la prochaine version connectée.</div></div></section>
+<section class="page" id="fleet"><div class="heading"><div><div class="eyebrow">Vehicles</div><h1>Notre flotte</h1><p>Vos catégories de véhicules.</p></div></div><div class="kpis"><div class="kpi"><div class="kpi-top">Berline VIP</div><div class="kpi-value">01</div><div class="kpi-foot">Catégorie</div></div><div class="kpi"><div class="kpi-top">Berline Business</div><div class="kpi-value">02</div><div class="kpi-foot">Catégorie</div></div><div class="kpi"><div class="kpi-top">SUV Luxury</div><div class="kpi-value">03</div><div class="kpi-foot">Catégorie</div></div><div class="kpi"><div class="kpi-top">Premium Sport</div><div class="kpi-value">04</div><div class="kpi-foot">Catégorie</div></div></div></section>
+<section class="page" id="quotes"><div class="heading"><div><div class="eyebrow">Finance</div><h1>Devis & factures</h1><p>Préparez vos offres et suivez votre facturation.</p></div></div><div class="panel"><div class="activity-empty"><b>Module à configurer</b>La création et l’envoi de documents seront activés dans une prochaine étape.</div></div></section>
 
-/* === LIMO VIP SERVICES: refined navigation, tactile buttons and seamless hero === */
-:root{--nav-radius:17px;--gold-shadow:0 4px 0 #805b20,0 8px 18px rgba(0,0,0,.28)}
-.site-header{box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.nav{gap:9px;padding:5px 0 14px}
-.nav a{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 17px;border:1px solid rgba(216,170,85,.58);border-radius:var(--nav-radius);background:linear-gradient(155deg,#202630 0%,#11151c 58%,#0b0e13 100%)!important;color:#f5e8cb!important;box-shadow:0 3px 0 #684b20,0 6px 13px rgba(0,0,0,.26);font-weight:600;letter-spacing:.12px;transition:transform .16s ease,box-shadow .16s ease,background .16s ease,color .16s ease,border-color .16s ease}
-.nav a:first-child,.nav a[aria-current="page"]{background:linear-gradient(145deg,#f6d99a,#c9953c)!important;color:#21180b!important;border-color:#f0ca7c!important;box-shadow:0 3px 0 #805b20,0 7px 16px rgba(0,0,0,.24);font-weight:700}
-.nav a:hover{transform:translateY(-2px);border-color:#f4d18c!important;box-shadow:0 5px 0 #805b20,0 10px 18px rgba(0,0,0,.3);color:#ffe5ad!important}
-.nav a:active{transform:translateY(3px) scale(.985);background:linear-gradient(145deg,#d7a64f,#986b25)!important;color:#fff!important;box-shadow:inset 0 2px 5px rgba(0,0,0,.28),0 0 0 #805b20}
-.nav a:focus-visible,.button:focus-visible{outline:3px solid #f2cf8a;outline-offset:3px}
-.nav .nav-quote{margin-left:0;border:1px solid #e0b45e!important;color:#ffe0a0!important;background:linear-gradient(145deg,#292117,#11151c)!important}
-.button{border-radius:15px;box-shadow:0 4px 0 #805b20,0 8px 17px rgba(0,0,0,.28);transition:transform .16s ease,box-shadow .16s ease,filter .16s ease,background .16s ease}
-.button:hover{transform:translateY(-2px);filter:brightness(1.07);box-shadow:0 6px 0 #805b20,0 12px 20px rgba(0,0,0,.3)}
-.button:active{transform:translateY(3px) scale(.985);filter:saturate(1.18);background:linear-gradient(145deg,#c18b31,#8e6424)!important;color:#fff!important;box-shadow:inset 0 2px 6px rgba(0,0,0,.25),0 0 0 #805b20}
-.button.outline{background:linear-gradient(155deg,#202630,#10141b);box-shadow:0 4px 0 #805b20,0 8px 17px rgba(0,0,0,.28)}
-/* Fade the hero photo into the page background instead of showing a hard rectangular edge. */
-.hero-image{isolation:isolate;overflow:hidden;background:#080a0e}
-.hero-image img{position:relative;z-index:0;width:100%;height:100%;object-fit:cover;object-position:center center;-webkit-mask-image:radial-gradient(ellipse 88% 82% at 50% 48%,#000 56%,rgba(0,0,0,.92) 70%,rgba(0,0,0,.45) 88%,transparent 100%);mask-image:radial-gradient(ellipse 88% 82% at 50% 48%,#000 56%,rgba(0,0,0,.92) 70%,rgba(0,0,0,.45) 88%,transparent 100%)}
-.hero-image:before{z-index:1;pointer-events:none;background:linear-gradient(90deg,#090c11 0%,transparent 28%,transparent 76%,#090c11 100%),linear-gradient(180deg,#090c11 0%,transparent 17%,transparent 70%,#090c11 100%)!important}
-/* Light theme: force readable dark text on pale surfaces while preserving gold branding. */
-body.light{color:#202a34}
-body.light .nav a{color:#26313c!important;background:linear-gradient(155deg,#fff,#e8e0d3)!important;border-color:#b99150!important;box-shadow:0 3px 0 #a17a3c,0 6px 13px rgba(34,28,18,.13)}
-body.light .nav a:first-child,body.light .nav a[aria-current="page"]{background:linear-gradient(145deg,#f6d99a,#c9953c)!important;color:#21180b!important}
-body.light .nav a:active{background:linear-gradient(145deg,#d7a64f,#986b25)!important;color:#fff!important}
-body.light .nav .nav-quote{color:#76531e!important;background:linear-gradient(145deg,#fff8e9,#e8ddc9)!important}
-body.light .hero-image{background:#f2eee5}
-body.light .hero-image:before{background:linear-gradient(90deg,#e9e1d4 0%,transparent 28%,transparent 76%,#e9e1d4 100%),linear-gradient(180deg,#e9e1d4 0%,transparent 17%,transparent 70%,#e9e1d4 100%)!important}
-body.light .hero-image img{-webkit-mask-image:radial-gradient(ellipse 88% 82% at 50% 48%,#000 56%,rgba(0,0,0,.92) 70%,rgba(0,0,0,.45) 88%,transparent 100%);mask-image:radial-gradient(ellipse 88% 82% at 50% 48%,#000 56%,rgba(0,0,0,.92) 70%,rgba(0,0,0,.45) 88%,transparent 100%)}
-body.light .section-title,body.light .card-content h3,body.light .process-card h3,body.light .quote-box h3,body.light .detail-layout h2,body.light .contact-tile h3{color:#76531e}
-body.light .section-lead,body.light .card-content p,body.light .process-card p,body.light .detail-layout p,body.light .detail-layout li,body.light .contact-tile p,body.light .faq details p{color:#46515c}
-body.light .faq summary{color:#76531e}
-@media(max-width:600px){
- .site-header{padding:0 4%}
- .topbar{min-height:72px;gap:7px}
- .nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:5px 0 13px;align-items:stretch}
- .nav a{width:100%;min-width:0;min-height:43px;padding:10px 7px;font-size:11px;line-height:1.2;text-align:center;border-radius:14px}
- .nav .nav-quote{grid-column:1/-1;justify-self:center;width:min(100%,260px);margin:2px auto 0}
- .hero-image{background:#080a0e}
- .hero-image img{object-position:center 58%;-webkit-mask-image:radial-gradient(ellipse 96% 84% at 50% 46%,#000 58%,rgba(0,0,0,.9) 72%,rgba(0,0,0,.38) 91%,transparent 100%);mask-image:radial-gradient(ellipse 96% 84% at 50% 46%,#000 58%,rgba(0,0,0,.9) 72%,rgba(0,0,0,.38) 91%,transparent 100%)}
- .hero-image:before{background:linear-gradient(180deg,#090c11 0%,transparent 15%,transparent 67%,#090c11 100%)!important}
- body.light .hero-image:before{background:linear-gradient(180deg,#e9e1d4 0%,transparent 15%,transparent 67%,#e9e1d4 100%)!important}
-}
-@media(prefers-reduced-motion:reduce){.nav a,.button{transition:none}}
-
-</style>
-
-<script id="limo-complete-i18n">
-(function(){
- const dict = {"☾ Mode sombre": {"en": "☾ Dark mode", "ar": "☾ الوضع الداكن", "de": "☾ Dunkelmodus", "it": "☾ Modalità scura", "es": "☾ Modo oscuro"}, "☀ Mode clair": {"en": "☀ Light mode", "ar": "☀ الوضع الفاتح", "de": "☀ Heller Modus", "it": "☀ Modalità chiara", "es": "☀ Modo claro"}, "⌂ Accueil": {"en": "⌂ Home", "ar": "⌂ الرئيسية", "de": "⌂ Startseite", "it": "⌂ Home", "es": "⌂ Inicio"}, "Nos Services": {"en": "Our Services", "ar": "خدماتنا", "de": "Unsere Services", "it": "I nostri servizi", "es": "Nuestros servicios"}, "Notre Flotte": {"en": "Our Fleet", "ar": "أسطولنا", "de": "Unsere Flotte", "it": "La nostra flotta", "es": "Nuestra flota"}, "Comment ça marche": {"en": "How it works", "ar": "كيف تعمل الخدمة", "de": "So funktioniert es", "it": "Come funziona", "es": "Cómo funciona"}, "À propos": {"en": "About us", "ar": "من نحن", "de": "Über uns", "it": "Chi siamo", "es": "Sobre nosotros"}, "Contact": {"en": "Contact", "ar": "اتصل بنا", "de": "Kontakt", "it": "Contatti", "es": "Contacto"}, "Réserver / Devis": {"en": "Book / Get a quote", "ar": "احجز / اطلب عرض سعر", "de": "Buchen / Angebot", "it": "Prenota / Preventivo", "es": "Reservar / Presupuesto"}, "Plus qu’un transport, une expérience pensée autour du confort, de la ponctualité et de la confiance.": {"en": "More than transport: an experience built around comfort, punctuality and trust.", "ar": "أكثر من مجرد نقل: تجربة تقوم على الراحة والالتزام بالمواعيد والثقة.", "de": "Mehr als Transport: ein Erlebnis, geprägt von Komfort, Pünktlichkeit und Vertrauen.", "it": "Più di un trasporto: un’esperienza basata su comfort, puntualità e fiducia.", "es": "Más que transporte: una experiencia basada en comodidad, puntualidad y confianza."}, "LUXURY · TRUST · CONNECTIONS": {"en": "LUXURY · TRUST · CONNECTIONS", "ar": "الفخامة · الثقة · التواصل", "de": "LUXUS · VERTRAUEN · VERBINDUNGEN", "it": "LUSSO · FIDUCIA · CONNESSIONI", "es": "LUJO · CONFIANZA · CONEXIONES"}, "Le sens du déplacement haut de gamme": {"en": "The meaning of premium travel", "ar": "معنى التنقّل الراقي", "de": "Anspruchsvolles Reisen", "it": "Il valore degli spostamenti premium", "es": "El sentido del viaje premium"}, "LIMO VIP SERVICES présente une offre de mobilité privée et professionnelle : transferts, trajets longue distance, déplacements d’affaires et événements.": {"en": "LIMO VIP SERVICES offers private and business mobility: transfers, long-distance journeys, business travel and events.", "ar": "تقدّم LIMO VIP SERVICES خدمات تنقّل خاصة ومهنية: التنقّلات، والرحلات الطويلة، ورحلات الأعمال والمناسبات.", "de": "LIMO VIP SERVICES bietet private und geschäftliche Mobilität: Transfers, Langstreckenfahrten, Geschäftsreisen und Veranstaltungen.", "it": "LIMO VIP SERVICES propone servizi di mobilità privata e professionale: transfer, viaggi a lunga distanza, trasferte di lavoro ed eventi.", "es": "LIMO VIP SERVICES ofrece movilidad privada y profesional: traslados, viajes de larga distancia, desplazamientos de negocios y eventos."}, "Chaque demande est étudiée individuellement. La catégorie de véhicule et les modalités du trajet sont confirmées après vérification des disponibilités.": {"en": "Every request is reviewed individually. The vehicle category and journey details are confirmed after availability is checked.", "ar": "تتم دراسة كل طلب على حدة، ويتم تأكيد فئة السيارة وتفاصيل الرحلة بعد التثبت من التوفّر.", "de": "Jede Anfrage wird individuell geprüft. Fahrzeugkategorie und Fahrtbedingungen werden nach Verfügbarkeitsprüfung bestätigt.", "it": "Ogni richiesta viene valutata individualmente. La categoria del veicolo e i dettagli del viaggio sono confermati dopo aver verificato la disponibilità.", "es": "Cada solicitud se estudia individualmente. La categoría del vehículo y los detalles del trayecto se confirman tras comprobar la disponibilidad."}, "Parler de votre trajet": {"en": "Discuss your journey", "ar": "تحدّث عن رحلتك", "de": "Ihre Fahrt besprechen", "it": "Parla del tuo viaggio", "es": "Hablar de su viaje"}, "Notre engagement": {"en": "Our commitment", "ar": "التزامنا", "de": "Unser Engagement", "it": "Il nostro impegno", "es": "Nuestro compromiso"}, "Écoute": {"en": "Listening", "ar": "الإنصات", "de": "Zuhören", "it": "Ascolto", "es": "Escucha"}, "Comprendre votre itinéraire et vos attentes avant de proposer une solution.": {"en": "Understanding your route and expectations before proposing a solution.", "ar": "فهم مسارك وتوقّعاتك قبل اقتراح الحل المناسب.", "de": "Ihre Route und Erwartungen verstehen, bevor wir eine Lösung vorschlagen.", "it": "Comprendere il tuo itinerario e le tue aspettative prima di proporre una soluzione.", "es": "Comprender su ruta y expectativas antes de proponer una solución."}, "Confort": {"en": "Comfort", "ar": "الراحة", "de": "Komfort", "it": "Comfort", "es": "Comodidad"}, "Privilégier une expérience de voyage agréable et adaptée à votre déplacement.": {"en": "Prioritising a pleasant travel experience suited to your journey.", "ar": "توفير تجربة سفر مريحة ومناسبة لتنقّلك.", "de": "Ein angenehmes Reiseerlebnis passend zu Ihrer Fahrt ermöglichen.", "it": "Privilegiare un’esperienza di viaggio piacevole e adatta al tuo spostamento.", "es": "Priorizar una experiencia de viaje agradable y adaptada a su trayecto."}, "Clarté": {"en": "Clarity", "ar": "الوضوح", "de": "Klarheit", "it": "Chiarezza", "es": "Claridad"}, "Confirmer les détails et la disponibilité avant toute réservation définitive.": {"en": "Confirming details and availability before any final booking.", "ar": "تأكيد التفاصيل والتوفّر قبل تثبيت أي حجز نهائي.", "de": "Details und Verfügbarkeit vor einer endgültigen Buchung bestätigen.", "it": "Confermare i dettagli e la disponibilità prima di qualsiasi prenotazione definitiva.", "es": "Confirmar los detalles y la disponibilidad antes de cualquier reserva definitiva."}, "Luxury. Trust. Connections.": {"en": "Luxury. Trust. Connections.", "ar": "الفخامة. الثقة. التواصل.", "de": "Luxury. Trust. Connections.", "it": "Luxury. Trust. Connections.", "es": "Luxury. Trust. Connections."}, "Services": {"en": "Services", "ar": "الخدمات", "de": "Services", "it": "Servizi", "es": "Servicios"}, "Flotte": {"en": "Fleet", "ar": "الأسطول", "de": "Flotte", "it": "Flotta", "es": "Flota"}, "Réservation": {"en": "Booking", "ar": "الحجز", "de": "Reservierung", "it": "Prenotazione", "es": "Reserva"}, "Plus qu’un transport,": {"en": "More than transport,", "ar": "أكثر من مجرد نقل،", "de": "Mehr als Transport,", "it": "Più di un trasporto,", "es": "Más que transporte,"}, "une expérience unique.": {"en": "a unique experience.", "ar": "تجربة فريدة.", "de": "ein einzigartiges Erlebnis.", "it": "un’esperienza unica.", "es": "una experiencia única."}, "RESTONS EN CONTACT": {"en": "LET’S KEEP IN TOUCH", "ar": "لنبقَ على تواصل", "de": "BLEIBEN WIR IN KONTAKT", "it": "RESTIAMO IN CONTATTO", "es": "SIGAMOS EN CONTACTO"}, "Décrivez votre besoin et votre itinéraire. Notre équipe pourra étudier votre demande et les disponibilités.": {"en": "Describe your needs and route. Our team can review your request and availability.", "ar": "اشرح حاجتك ومسارك. يمكن لفريقنا دراسة طلبك والتثبّت من التوفّر.", "de": "Beschreiben Sie Ihren Bedarf und Ihre Route. Unser Team prüft Ihre Anfrage und die Verfügbarkeit.", "it": "Descrivi le tue esigenze e il tuo itinerario. Il nostro team potrà valutare la richiesta e la disponibilità.", "es": "Describa sus necesidades y su ruta. Nuestro equipo podrá estudiar su solicitud y la disponibilidad."}, "Demande de devis": {"en": "Quote request", "ar": "طلب عرض سعر", "de": "Angebotsanfrage", "it": "Richiesta di preventivo", "es": "Solicitud de presupuesto"}, "Indiquez votre départ, votre destination, la date et la catégorie souhaitée.": {"en": "Enter your departure, destination, date and preferred category.", "ar": "حدّد نقطة الانطلاق والوجهة والتاريخ وفئة السيارة المطلوبة.", "de": "Geben Sie Abfahrtsort, Ziel, Datum und gewünschte Kategorie an.", "it": "Indica partenza, destinazione, data e categoria preferita.", "es": "Indique origen, destino, fecha y categoría deseada."}, "Ouvrir le formulaire →": {"en": "Open the form →", "ar": "افتح الاستمارة ←", "de": "Formular öffnen →", "it": "Apri il modulo →", "es": "Abrir el formulario →"}, "Nos services": {"en": "Our services", "ar": "خدماتنا", "de": "Unsere Services", "it": "I nostri servizi", "es": "Nuestros servicios"}, "Transferts privés, voyages longue distance, mobilité professionnelle et événements.": {"en": "Private transfers, long-distance journeys, business mobility and events.", "ar": "تنقّلات خاصة ورحلات طويلة وتنقّل مهني ومناسبات.", "de": "Private Transfers, Langstreckenfahrten, geschäftliche Mobilität und Events.", "it": "Transfer privati, viaggi a lunga distanza, mobilità professionale ed eventi.", "es": "Traslados privados, viajes largos, movilidad profesional y eventos."}, "Voir les services →": {"en": "View services →", "ar": "عرض الخدمات ←", "de": "Services ansehen →", "it": "Vedi i servizi →", "es": "Ver servicios →"}, "Notre flotte": {"en": "Our fleet", "ar": "أسطولنا", "de": "Unsere Flotte", "it": "La nostra flotta", "es": "Nuestra flota"}, "Berline VIP, berline business, SUV luxury et premium sport selon disponibilité.": {"en": "VIP saloon, business saloon, luxury SUV and premium sport, subject to availability.", "ar": "سيارة سيدان VIP، سيدان للأعمال، SUV فاخرة وسيارة رياضية مميّزة حسب التوفّر.", "de": "VIP-Limousine, Business-Limousine, Luxury-SUV und Premium-Sportwagen je nach Verfügbarkeit.", "it": "Berlina VIP, berlina business, SUV luxury e premium sport secondo disponibilità.", "es": "Berlina VIP, berlina business, SUV de lujo y premium sport según disponibilidad."}, "Découvrir la flotte →": {"en": "Explore the fleet →", "ar": "اكتشف الأسطول ←", "de": "Flotte entdecken →", "it": "Scopri la flotta →", "es": "Descubrir la flota →"}, "Une demande personnalisée": {"en": "A personalised request", "ar": "طلب مخصّص", "de": "Eine individuelle Anfrage", "it": "Una richiesta personalizzata", "es": "Una solicitud personalizada"}, "Le formulaire prépare les informations de votre trajet. Les coordonnées officielles de réception (WhatsApp ou e-mail) doivent être ajoutées pour activer l’envoi direct.": {"en": "The form prepares your journey details. Official receiving contact details (WhatsApp or email) must be added to enable direct sending.", "ar": "تُحضّر الاستمارة تفاصيل رحلتك. يجب إضافة بيانات التواصل الرسمية (واتساب أو البريد الإلكتروني) لتفعيل الإرسال المباشر.", "de": "Das Formular bereitet Ihre Fahrtdaten vor. Offizielle Empfangskontaktdaten (WhatsApp oder E-Mail) müssen ergänzt werden, um den direkten Versand zu aktivieren.", "it": "Il modulo prepara i dettagli del viaggio. Per attivare l’invio diretto, occorre aggiungere i recapiti ufficiali (WhatsApp o e-mail).", "es": "El formulario prepara los datos del viaje. Para activar el envío directo, deben añadirse los datos oficiales de contacto (WhatsApp o correo electrónico)."}, "Préparer ma demande": {"en": "Prepare my request", "ar": "حضّر طلبي", "de": "Anfrage vorbereiten", "it": "Prepara la mia richiesta", "es": "Preparar mi solicitud"}, "CONFORT & ÉLÉGANCE": {"en": "COMFORT & ELEGANCE", "ar": "الراحة والأناقة", "de": "KOMFORT & ELEGANZ", "it": "COMFORT & ELEGANZA", "es": "COMODIDAD Y ELEGANCIA"}, "Choisissez la catégorie qui correspond à votre trajet. Le véhicule exact est confirmé selon les disponibilités.": {"en": "Choose the category that suits your journey. The exact vehicle is confirmed subject to availability.", "ar": "اختر الفئة المناسبة لرحلتك. يتم تأكيد السيارة المحدّدة حسب التوفّر.", "de": "Wählen Sie die passende Kategorie. Das konkrete Fahrzeug wird je nach Verfügbarkeit bestätigt.", "it": "Scegli la categoria adatta al tuo viaggio. Il veicolo esatto viene confermato in base alla disponibilità.", "es": "Elija la categoría adecuada para su trayecto. El vehículo exacto se confirma según disponibilidad."}, "Notre sélection de véhicules": {"en": "Our vehicle selection", "ar": "اختيارنا من السيارات", "de": "Unsere Fahrzeugauswahl", "it": "La nostra selezione di veicoli", "es": "Nuestra selección de vehículos"}, "Berline VIP": {"en": "VIP Saloon", "ar": "سيدان VIP", "de": "VIP-Limousine", "it": "Berlina VIP", "es": "Berlina VIP"}, "Élégance et confort pour vos trajets privés.": {"en": "Elegance and comfort for private journeys.", "ar": "أناقة وراحة لتنقّلاتك الخاصة.", "de": "Eleganz und Komfort für private Fahrten.", "it": "Eleganza e comfort per i tuoi viaggi privati.", "es": "Elegancia y comodidad para sus trayectos privados."}, "Découvrir ce véhicule →": {"en": "Explore this vehicle →", "ar": "اكتشف هذه السيارة ←", "de": "Dieses Fahrzeug entdecken →", "it": "Scopri questo veicolo →", "es": "Descubrir este vehículo →"}, "Berline Business": {"en": "Business Saloon", "ar": "سيدان للأعمال", "de": "Business-Limousine", "it": "Berlina Business", "es": "Berlina Business"}, "Un cadre adapté aux déplacements professionnels.": {"en": "A setting suited to business travel.", "ar": "راحة مناسبة للتنقّلات المهنية.", "de": "Ein passendes Ambiente für Geschäftsfahrten.", "it": "Un ambiente adatto agli spostamenti professionali.", "es": "Un entorno adecuado para viajes de negocios."}, "SUV Luxury": {"en": "Luxury SUV", "ar": "سيارة SUV فاخرة", "de": "Luxury-SUV", "it": "SUV Luxury", "es": "SUV de lujo"}, "Espace et confort pour vos voyages.": {"en": "Space and comfort for your journeys.", "ar": "مساحة وراحة لرحلاتك.", "de": "Platz und Komfort für Ihre Reisen.", "it": "Spazio e comfort per i tuoi viaggi.", "es": "Espacio y comodidad para sus viajes."}, "Premium Sport": {"en": "Premium Sport", "ar": "رياضية مميّزة", "de": "Premium Sport", "it": "Premium Sport", "es": "Premium Sport"}, "Une touche distinctive pour vos occasions.": {"en": "A distinctive touch for your occasions.", "ar": "لمسة مميّزة لمناسباتك.", "de": "Eine besondere Note für Ihre Anlässe.", "it": "Un tocco distintivo per le tue occasioni.", "es": "Un toque distintivo para sus ocasiones."}, "Réserver / Demander un devis": {"en": "Book / Request a quote", "ar": "احجز / اطلب عرض سعر", "de": "Buchen / Angebot anfordern", "it": "Prenota / Richiedi un preventivo", "es": "Reservar / Solicitar presupuesto"}, "Chauffeur privé": {"en": "Private chauffeur", "ar": "سائق خاص", "de": "Privatchauffeur", "it": "Autista privato", "es": "Chófer privado"}, "Voyages longue distance": {"en": "Long-distance journeys", "ar": "رحلات طويلة المسافة", "de": "Langstreckenfahrten", "it": "Viaggi a lunga distanza", "es": "Viajes de larga distancia"}, "Mobilité professionnelle": {"en": "Business mobility", "ar": "التنقّل المهني", "de": "Geschäftliche Mobilität", "it": "Mobilità professionale", "es": "Movilidad profesional"}, "Voyagez en toute sérénité avec une expérience de transport haut de gamme, confortable et personnalisée, selon votre itinéraire en Europe.": {"en": "Travel with peace of mind through a premium, comfortable and personalised transport experience tailored to your route in Europe.", "ar": "تنقّل براحة واطمئنان مع تجربة نقل راقية ومريحة ومخصّصة حسب مسارك في أوروبا.", "de": "Reisen Sie entspannt mit einem hochwertigen, komfortablen und individuellen Transporterlebnis nach Ihrer Route in Europa.", "it": "Viaggia in tutta serenità con un’esperienza di trasporto premium, confortevole e personalizzata in base al tuo itinerario in Europa.", "es": "Viaje con tranquilidad gracias a una experiencia de transporte premium, cómoda y personalizada según su ruta por Europa."}, "➤ Demander un devis": {"en": "➤ Request a quote", "ar": "➤ اطلب عرض سعر", "de": "➤ Angebot anfordern", "it": "➤ Richiedi un preventivo", "es": "➤ Solicitar presupuesto"}, "Découvrir nos services": {"en": "Explore our services", "ar": "اكتشف خدماتنا", "de": "Unsere Services entdecken", "it": "Scopri i nostri servizi", "es": "Descubrir nuestros servicios"}, "Premium": {"en": "Premium", "ar": "مميّز", "de": "Premium", "it": "Premium", "es": "Premium"}, "Ponctualité": {"en": "Punctuality", "ar": "الالتزام بالمواعيد", "de": "Pünktlichkeit", "it": "Puntualità", "es": "Puntualidad"}, "& organisation": {"en": "& organisation", "ar": "والتنظيم", "de": "& Organisation", "it": "& organizzazione", "es": "y organización"}, "Service": {"en": "Service", "ar": "الخدمة", "de": "Service", "it": "Servizio", "es": "Servicio"}, "personnalisé": {"en": "personalised", "ar": "مخصّصة", "de": "individuell", "it": "personalizzato", "es": "personalizado"}, "Trajets": {"en": "Journeys", "ar": "الرحلات", "de": "Fahrten", "it": "Viaggi", "es": "Trayectos"}, "sur mesure": {"en": "tailored", "ar": "حسب الطلب", "de": "maßgeschneidert", "it": "su misura", "es": "a medida"}, "Qualité": {"en": "Quality", "ar": "الجودة", "de": "Qualität", "it": "Qualità", "es": "Calidad"}, "de service": {"en": "of service", "ar": "الخدمة", "de": "des Services", "it": "del servizio", "es": "del servicio"}, "L’exigence du transport VIP": {"en": "The standards of VIP transport", "ar": "معايير النقل VIP", "de": "Anspruch an VIP-Transport", "it": "L’eccellenza del trasporto VIP", "es": "La excelencia del transporte VIP"}, "Un accompagnement élégant pour vos déplacements privés, professionnels et longue distance.": {"en": "Elegant support for your private, business and long-distance journeys.", "ar": "مرافقة راقية لتنقّلاتك الخاصة والمهنية ورحلاتك الطويلة.", "de": "Elegante Begleitung für private, geschäftliche und lange Fahrten.", "it": "Un accompagnamento elegante per i tuoi spostamenti privati, professionali e a lunga distanza.", "es": "Un servicio elegante para sus desplazamientos privados, profesionales y de larga distancia."}, "Voir notre flotte": {"en": "View our fleet", "ar": "شاهد أسطولنا", "de": "Unsere Flotte ansehen", "it": "Vedi la nostra flotta", "es": "Ver nuestra flota"}, "SIMPLE & TRANSPARENT": {"en": "SIMPLE & TRANSPARENT", "ar": "بسيطة وواضحة", "de": "EINFACH & TRANSPARENT", "it": "SEMPLICE & TRASPARENTE", "es": "SENCILLO Y TRANSPARENTE"}, "Comment ça marche ?": {"en": "How does it work?", "ar": "كيف تعمل الخدمة؟", "de": "Wie funktioniert es?", "it": "Come funziona?", "es": "¿Cómo funciona?"}, "Une demande simple, puis une proposition adaptée à votre itinéraire.": {"en": "A simple request, followed by a proposal tailored to your route.", "ar": "طلب بسيط، ثم اقتراح يناسب مسارك.", "de": "Eine einfache Anfrage, gefolgt von einem passenden Angebot für Ihre Route.", "it": "Una semplice richiesta, seguita da una proposta adatta al tuo itinerario.", "es": "Una solicitud sencilla y después una propuesta adaptada a su ruta."}, "Décrivez votre trajet": {"en": "Describe your journey", "ar": "حدّد مسارك", "de": "Beschreiben Sie Ihre Fahrt", "it": "Descrivi il tuo viaggio", "es": "Describa su trayecto"}, "Indiquez le départ, la destination, la date et le nombre de passagers.": {"en": "Enter the departure, destination, date and number of passengers.", "ar": "حدّد نقطة الانطلاق والوجهة والتاريخ وعدد المسافرين.", "de": "Geben Sie Abfahrt, Ziel, Datum und Anzahl der Fahrgäste an.", "it": "Indica partenza, destinazione, data e numero di passeggeri.", "es": "Indique origen, destino, fecha y número de pasajeros."}, "Recevez votre devis": {"en": "Receive your quote", "ar": "استلم عرض السعر", "de": "Erhalten Sie Ihr Angebot", "it": "Ricevi il preventivo", "es": "Reciba su presupuesto"}, "Nous étudions votre demande et la disponibilité d’une solution adaptée.": {"en": "We review your request and the availability of a suitable solution.", "ar": "ندرس طلبك ومدى توفّر الحل المناسب.", "de": "Wir prüfen Ihre Anfrage und die Verfügbarkeit einer passenden Lösung.", "it": "Esaminiamo la tua richiesta e la disponibilità di una soluzione adeguata.", "es": "Estudiamos su solicitud y la disponibilidad de una solución adecuada."}, "Confirmez votre voyage": {"en": "Confirm your journey", "ar": "أكّد رحلتك", "de": "Bestätigen Sie Ihre Fahrt", "it": "Conferma il tuo viaggio", "es": "Confirme su viaje"}, "La réservation est confirmée après validation de la proposition et des détails.": {"en": "The booking is confirmed after the proposal and details have been approved.", "ar": "يتم تأكيد الحجز بعد الموافقة على العرض والتفاصيل.", "de": "Die Buchung wird nach Bestätigung des Angebots und der Details verbindlich.", "it": "La prenotazione viene confermata dopo l’approvazione della proposta e dei dettagli.", "es": "La reserva se confirma tras validar la propuesta y los detalles."}, "NOS PRESTATIONS": {"en": "OUR SERVICES", "ar": "خدماتنا", "de": "UNSERE LEISTUNGEN", "it": "I NOSTRI SERVIZI", "es": "NUESTROS SERVICIOS"}, "Une solution adaptée aux trajets privés, transferts et déplacements ponctuels. Les détails sont confirmés selon le lieu et la disponibilité.": {"en": "A solution tailored to private journeys, transfers and occasional trips. Details are confirmed according to location and availability.", "ar": "حل مناسب للرحلات الخاصة والتنقّلات والمشاوير حسب الطلب. يتم تأكيد التفاصيل وفق المكان والتوفّر.", "de": "Eine passende Lösung für private Fahrten, Transfers und einzelne Fahrten. Details werden je nach Ort und Verfügbarkeit bestätigt.", "it": "Una soluzione adatta a viaggi privati, transfer e spostamenti occasionali. I dettagli vengono confermati in base al luogo e alla disponibilità.", "es": "Una solución adaptada a viajes privados, traslados y desplazamientos puntuales. Los detalles se confirman según el lugar y la disponibilidad."}, "Chaque demande est étudiée individuellement. La prestation et sa disponibilité sont confirmées avant réservation.": {"en": "Every request is reviewed individually. The service and its availability are confirmed before booking.", "ar": "تتم دراسة كل طلب على حدة، ويتم تأكيد الخدمة وتوفّرها قبل الحجز.", "de": "Jede Anfrage wird individuell geprüft. Leistung und Verfügbarkeit werden vor der Buchung bestätigt.", "it": "Ogni richiesta viene valutata individualmente. Il servizio e la sua disponibilità vengono confermati prima della prenotazione.", "es": "Cada solicitud se estudia individualmente. El servicio y su disponibilidad se confirman antes de reservar."}, "Demander un devis": {"en": "Request a quote", "ar": "اطلب عرض سعر", "de": "Angebot anfordern", "it": "Richiedi un preventivo", "es": "Solicitar presupuesto"}, "Tous les services": {"en": "All services", "ar": "كل الخدمات", "de": "Alle Services", "it": "Tutti i servizi", "es": "Todos los servicios"}, "Pour les déplacements entre villes et les trajets transfrontaliers, avec étude préalable de l’itinéraire.": {"en": "For travel between cities and cross-border journeys, with the route reviewed in advance.", "ar": "للرحلات بين المدن وعبر الحدود، بعد دراسة المسار مسبقاً.", "de": "Für Fahrten zwischen Städten und grenzüberschreitende Reisen mit vorheriger Routenprüfung.", "it": "Per spostamenti tra città e viaggi transfrontalieri, con valutazione preventiva dell’itinerario.", "es": "Para desplazamientos entre ciudades y viajes transfronterizos, con estudio previo de la ruta."}, "Une organisation adaptée aux rendez-vous professionnels, aux déplacements d’affaires et aux horaires convenus.": {"en": "Arrangements suited to business meetings, work travel and agreed schedules.", "ar": "تنظيم مناسب للاجتماعات المهنية ورحلات الأعمال والمواعيد المتفق عليها.", "de": "Eine Organisation passend zu Geschäftsterminen, Geschäftsreisen und vereinbarten Zeiten.", "it": "Un’organizzazione adatta a riunioni professionali, trasferte di lavoro e orari concordati.", "es": "Una organización adaptada a reuniones profesionales, viajes de negocios y horarios acordados."}, "Événements & VIP": {"en": "Events & VIP", "ar": "المناسبات وVIP", "de": "Events & VIP", "it": "Eventi & VIP", "es": "Eventos & VIP"}, "Une expérience raffinée pour vos invités et occasions spéciales.": {"en": "A refined experience for your guests and special occasions.", "ar": "تجربة راقية لضيوفك ومناسباتك الخاصة.", "de": "Ein stilvolles Erlebnis für Ihre Gäste und besonderen Anlässe.", "it": "Un’esperienza raffinata per i tuoi ospiti e le occasioni speciali.", "es": "Una experiencia refinada para sus invitados y ocasiones especiales."}, "Une prestation de transport pensée pour les événements, les invités et les occasions particulières.": {"en": "A transport service designed for events, guests and special occasions.", "ar": "خدمة نقل مصمّمة للمناسبات والضيوف والاحتفالات الخاصة.", "de": "Ein Fahrservice für Veranstaltungen, Gäste und besondere Anlässe.", "it": "Un servizio di trasporto pensato per eventi, ospiti e occasioni speciali.", "es": "Un servicio de transporte pensado para eventos, invitados y ocasiones especiales."}, "En savoir plus →": {"en": "Learn more →", "ar": "اعرف المزيد ←", "de": "Mehr erfahren →", "it": "Scopri di più →", "es": "Más información →"}, "Vehicule exact et sa disponibilité sont confirmés après étude de votre trajet.": {"en": "The exact vehicle and its availability are confirmed after reviewing your trip.", "ar": "يتم تأكيد السيارة المحدّدة وتوفّرها بعد دراسة رحلتك.", "de": "Das konkrete Fahrzeug und seine Verfügbarkeit werden nach Prüfung Ihrer Fahrt bestätigt.", "it": "Il veicolo esatto e la sua disponibilità vengono confermati dopo aver valutato il viaggio.", "es": "El vehículo exacto y su disponibilidad se confirman tras estudiar su viaje."}, "Le véhicule exact et sa disponibilité sont confirmés après étude de votre trajet.": {"en": "The exact vehicle and its availability are confirmed after reviewing your journey.", "ar": "يتم تأكيد السيارة المحدّدة وتوفّرها بعد دراسة رحلتك.", "de": "Das konkrete Fahrzeug und seine Verfügbarkeit werden nach Prüfung Ihrer Fahrt bestätigt.", "it": "Il veicolo esatto e la sua disponibilità vengono confermati dopo aver valutato il viaggio.", "es": "El vehículo exacto y su disponibilidad se confirman tras estudiar su trayecto."}, "Retour à la flotte": {"en": "Back to the fleet", "ar": "العودة إلى الأسطول", "de": "Zurück zur Flotte", "it": "Torna alla flotta", "es": "Volver a la flota"}, "Réservation & Devis": {"en": "Booking & Quote", "ar": "الحجز وعرض السعر", "de": "Buchung & Angebot", "it": "Prenotazione e preventivo", "es": "Reserva y presupuesto"}, "VOTRE TRAJET, NOTRE ATTENTION": {"en": "YOUR JOURNEY, OUR ATTENTION", "ar": "رحلتك، عنايتنا", "de": "IHRE FAHRT, UNSERE AUFMERKSAMKEIT", "it": "IL TUO VIAGGIO, LA NOSTRA ATTENZIONE", "es": "SU VIAJE, NUESTRA ATENCIÓN"}, "Partagez votre itinéraire. Nous étudierons une solution adaptée à vos besoins et à la disponibilité dans les pays concernés.": {"en": "Share your route. We will review a solution suited to your needs and availability in the countries concerned.", "ar": "شاركنا مسارك. سندرس حلاً يناسب احتياجاتك والتوفّر في البلدان المعنية.", "de": "Teilen Sie Ihre Route. Wir prüfen eine passende Lösung entsprechend Ihrem Bedarf und der Verfügbarkeit in den betreffenden Ländern.", "it": "Condividi il tuo itinerario. Valuteremo una soluzione adatta alle tue esigenze e alla disponibilità nei paesi interessati.", "es": "Comparta su ruta. Estudiaremos una solución adaptada a sus necesidades y a la disponibilidad en los países correspondientes."}, "Demandes de trajets dans plusieurs pays européens": {"en": "Journey requests across several European countries", "ar": "طلبات رحلات في عدّة بلدان أوروبية", "de": "Fahrtanfragen in mehreren europäischen Ländern", "it": "Richieste di viaggio in diversi paesi europei", "es": "Solicitudes de trayectos en varios países europeos"}, "Différentes catégories de véhicules": {"en": "Different vehicle categories", "ar": "فئات مختلفة من السيارات", "de": "Verschiedene Fahrzeugkategorien", "it": "Diverse categorie di veicoli", "es": "Diferentes categorías de vehículos"}, "Devis personnalisé, sans tarif automatique": {"en": "Personalised quote, no automatic pricing", "ar": "عرض سعر مخصّص دون تسعيرة آلية", "de": "Individuelles Angebot ohne automatische Preisberechnung", "it": "Preventivo personalizzato, senza tariffa automatica", "es": "Presupuesto personalizado, sin tarifa automática"}, "✈ Demander un devis": {"en": "✈ Request a quote", "ar": "✈ اطلب عرض سعر", "de": "✈ Angebot anfordern", "it": "✈ Richiedi un preventivo", "es": "✈ Solicitar presupuesto"}, "Complétez les informations pour préparer votre demande.": {"en": "Complete the information to prepare your request.", "ar": "أكمل المعلومات لإعداد طلبك.", "de": "Füllen Sie die Angaben aus, um Ihre Anfrage vorzubereiten.", "it": "Completa le informazioni per preparare la richiesta.", "es": "Complete la información para preparar su solicitud."}, "Ville et pays de départ *": {"en": "Departure city and country *", "ar": "مدينة وبلد الانطلاق *", "de": "Abfahrtsstadt und Land *", "it": "Città e paese di partenza *", "es": "Ciudad y país de salida *"}, "Ville et pays de destination *": {"en": "Destination city and country *", "ar": "مدينة وبلد الوصول *", "de": "Zielstadt und Land *", "it": "Città e paese di destinazione *", "es": "Ciudad y país de destino *"}, "Date du voyage *": {"en": "Travel date *", "ar": "تاريخ الرحلة *", "de": "Reisedatum *", "it": "Data del viaggio *", "es": "Fecha del viaje *"}, "Passagers": {"en": "Passengers", "ar": "المسافرون", "de": "Fahrgäste", "it": "Passeggeri", "es": "Pasajeros"}, "Catégorie souhaitée": {"en": "Preferred category", "ar": "الفئة المطلوبة", "de": "Gewünschte Kategorie", "it": "Categoria desiderata", "es": "Categoría deseada"}, "Conseil souhaité": {"en": "Advice requested", "ar": "أرغب في الحصول على اقتراح", "de": "Beratung gewünscht", "it": "Consulenza richiesta", "es": "Asesoramiento solicitado"}, "Nom complet *": {"en": "Full name *", "ar": "الاسم الكامل *", "de": "Vollständiger Name *", "it": "Nome completo *", "es": "Nombre completo *"}, "E-mail *": {"en": "Email *", "ar": "البريد الإلكتروني *", "de": "E-Mail *", "it": "E-mail *", "es": "Correo electrónico *"}, "Téléphone *": {"en": "Phone *", "ar": "الهاتف *", "de": "Telefon *", "it": "Telefono *", "es": "Teléfono *"}, "Détails complémentaires (facultatif)": {"en": "Additional details (optional)", "ar": "تفاصيل إضافية (اختياري)", "de": "Weitere Angaben (optional)", "it": "Dettagli aggiuntivi (facoltativo)", "es": "Detalles adicionales (opcional)"}, "Préparer ma demande →": {"en": "Prepare my request →", "ar": "حضّر طلبي ←", "de": "Anfrage vorbereiten →", "it": "Prepara la mia richiesta →", "es": "Preparar mi solicitud →"}, "Version de démonstration : ce formulaire n’envoie ni ne sauvegarde encore les demandes. La disponibilité et le devis doivent être confirmés avant toute réservation.": {"en": "Demo version: this form does not yet send or save requests. Availability and the quote must be confirmed before any booking.", "ar": "نسخة تجريبية: هذه الاستمارة لا ترسل الطلبات ولا تحفظها حالياً. يجب تأكيد التوفّر وعرض السعر قبل أي حجز.", "de": "Demoversion: Dieses Formular sendet oder speichert Anfragen noch nicht. Verfügbarkeit und Angebot müssen vor jeder Buchung bestätigt werden.", "it": "Versione dimostrativa: questo modulo non invia né salva ancora le richieste. Disponibilità e preventivo devono essere confermati prima di ogni prenotazione.", "es": "Versión de demostración: este formulario todavía no envía ni guarda solicitudes. La disponibilidad y el presupuesto deben confirmarse antes de reservar."}, "Ex. Paris, France": {"en": "E.g. Paris, France", "ar": "مثال: باريس، فرنسا", "de": "Z. B. Paris, Frankreich", "it": "Es. Parigi, Francia", "es": "Ej. París, Francia"}, "Ex. Milan, Italie": {"en": "E.g. Milan, Italy", "ar": "مثال: ميلانو، إيطاليا", "de": "Z. B. Mailand, Italien", "it": "Es. Milano, Italia", "es": "Ej. Milán, Italia"}, "Heure souhaitée, bagages, besoins particuliers…": {"en": "Preferred time, luggage, special requirements…", "ar": "الوقت المطلوب، الأمتعة، الاحتياجات الخاصة…", "de": "Gewünschte Uhrzeit, Gepäck, besondere Anforderungen…", "it": "Orario desiderato, bagagli, esigenze particolari…", "es": "Hora deseada, equipaje, necesidades especiales…"}, "Questions fréquentes": {"en": "Frequently asked questions", "ar": "الأسئلة الشائعة", "de": "Häufig gestellte Fragen", "it": "Domande frequenti", "es": "Preguntas frecuentes"}, "Quelques informations utiles avant votre demande.": {"en": "Some useful information before your request.", "ar": "بعض المعلومات المفيدة قبل إرسال طلبك.", "de": "Einige nützliche Informationen vor Ihrer Anfrage.", "it": "Alcune informazioni utili prima della richiesta.", "es": "Información útil antes de su solicitud."}, "Le service est-il disponible dans toute l’Europe ?": {"en": "Is the service available throughout Europe?", "ar": "هل الخدمة متاحة في كامل أوروبا؟", "de": "Ist der Service in ganz Europa verfügbar?", "it": "Il servizio è disponibile in tutta Europa?", "es": "¿Está disponible el servicio en toda Europa?"}, "Les tarifs sont-ils affichés immédiatement ?": {"en": "Are prices displayed immediately?", "ar": "هل تظهر الأسعار مباشرة؟", "de": "Werden die Preise sofort angezeigt?", "it": "I prezzi vengono mostrati subito?", "es": "¿Se muestran los precios inmediatamente?"}, "La réservation est-elle immédiate ?": {"en": "Is the booking immediate?", "ar": "هل يتم الحجز فوراً؟", "de": "Ist die Buchung sofort verbindlich?", "it": "La prenotazione è immediata?", "es": "¿La reserva es inmediata?"}, "Votre demande est vérifiée et prête. Pour activer son envoi direct, il faut encore configurer le numéro WhatsApp ou l’adresse e-mail officielle de LIMO VIP SERVICES.": {"en": "Your request is validated and ready. To enable direct sending, the official LIMO VIP SERVICES WhatsApp number or email address still needs to be configured.", "ar": "تم التثبت من طلبك وأصبح جاهزاً. لتفعيل الإرسال المباشر، يجب إعداد رقم واتساب أو البريد الإلكتروني الرسمي لـ LIMO VIP SERVICES.", "de": "Ihre Anfrage ist geprüft und bereit. Für den direkten Versand muss noch die offizielle WhatsApp-Nummer oder E-Mail-Adresse von LIMO VIP SERVICES eingerichtet werden.", "it": "La richiesta è stata verificata ed è pronta. Per attivare l’invio diretto, occorre configurare il numero WhatsApp o l’indirizzo e-mail ufficiale di LIMO VIP SERVICES.", "es": "Su solicitud está validada y lista. Para activar el envío directo, todavía hay que configurar el número oficial de WhatsApp o el correo electrónico de LIMO VIP SERVICES."}, "Nous étudions votre demande et la disponibilité d'une solution adaptée.": {"en": "We review your request and the availability of a suitable solution.", "ar": "ندرس طلبك ومدى توفّر حل مناسب.", "de": "Wir prüfen Ihre Anfrage und die Verfügbarkeit einer passenden Lösung.", "it": "Esaminiamo la richiesta e la disponibilità di una soluzione adeguata.", "es": "Estudiamos su solicitud y la disponibilidad de una solución adecuada."}, "Version de démonstration : ce formulaire n'envoie ni ne sauvegarde encore les demandes. La disponibilité et le devis doivent être confirmés avant toute réservation.": {"en": "Demo version: this form does not yet send or save requests. Availability and the quote must be confirmed before any booking.", "ar": "نسخة تجريبية: هذه الاستمارة لا ترسل الطلبات ولا تحفظها حالياً. يجب تأكيد التوفّر وعرض السعر قبل أي حجز.", "de": "Demoversion: Dieses Formular sendet oder speichert Anfragen noch nicht. Verfügbarkeit und Angebot müssen vor jeder Buchung bestätigt werden.", "it": "Versione dimostrativa: questo modulo non invia né salva ancora le richieste. Disponibilità e preventivo devono essere confermati prima di ogni prenotazione.", "es": "Versión de demostración: este formulario todavía no envía ni guarda solicitudes. La disponibilidad y el presupuesto deben confirmarse antes de reservar."}, "Transferts aéroport, gares, hôtels et déplacements privés avec chauffeur.": {"en": "Airport, train station, hotel and private chauffeur transfers.", "ar": "تنقّلات من وإلى المطارات والمحطات والفنادق مع سائق خاص.", "de": "Transfers zu Flughäfen, Bahnhöfen, Hotels und private Fahrten mit Chauffeur.", "it": "Transfer da aeroporti, stazioni, hotel e spostamenti privati con autista.", "es": "Traslados a aeropuertos, estaciones, hoteles y viajes privados con chófer."}, "Trajets interurbains et transfrontaliers dans le confort, selon disponibilité.": {"en": "Comfortable intercity and cross-border journeys, subject to availability.", "ar": "رحلات مريحة بين المدن وعبر الحدود، حسب التوفّر.", "de": "Komfortable Fahrten zwischen Städten und über Grenzen hinweg, je nach Verfügbarkeit.", "it": "Viaggi interurbani e transfrontalieri in comfort, secondo disponibilità.", "es": "Trayectos interurbanos y transfronterizos con comodidad, según disponibilidad."}, "Transport pour rendez-vous, événements et déplacements d’affaires.": {"en": "Transport for meetings, events and business trips.", "ar": "نقل للمواعيد والفعاليات ورحلات الأعمال.", "de": "Transport zu Terminen, Veranstaltungen und Geschäftsreisen.", "it": "Trasporto per appuntamenti, eventi e viaggi di lavoro.", "es": "Transporte para citas, eventos y viajes de negocios."}, "Des déplacements élégants, confortables et organisés selon vos besoins.": {"en": "Elegant, comfortable journeys arranged around your needs.", "ar": "تنقّلات راقية ومريحة ومنظّمة حسب احتياجاتك.", "de": "Elegante, komfortable Fahrten, ganz nach Ihren Bedürfnissen organisiert.", "it": "Spostamenti eleganti, confortevoli e organizzati secondo le tue esigenze.", "es": "Desplazamientos elegantes, cómodos y organizados según sus necesidades."}, "NOTRE FLOTTE": {"en": "OUR FLEET", "ar": "أسطولنا", "de": "UNSERE FLOTTE", "it": "LA NOSTRA FLOTTA", "es": "NUESTRA FLOTA"}, "Élégance et confort pour vos trajets privés. Le véhicule exact et sa disponibilité sont confirmés après étude de votre trajet.": {"en": "Elegance and comfort for private journeys. The exact vehicle and its availability are confirmed after reviewing your trip.", "ar": "أناقة وراحة لتنقّلاتك الخاصة. يتم تأكيد السيارة المحدّدة وتوفّرها بعد دراسة رحلتك.", "de": "Eleganz und Komfort für private Fahrten. Das konkrete Fahrzeug und seine Verfügbarkeit werden nach Prüfung Ihrer Fahrt bestätigt.", "it": "Eleganza e comfort per i tuoi viaggi privati. Il veicolo esatto e la sua disponibilità vengono confermati dopo aver valutato il viaggio.", "es": "Elegancia y comodidad para sus trayectos privados. El vehículo exacto y su disponibilidad se confirman tras estudiar su viaje."}, "Un cadre adapté aux déplacements professionnels. Le véhicule exact et sa disponibilité sont confirmés après étude de votre trajet.": {"en": "A setting suited to business travel. The exact vehicle and its availability are confirmed after reviewing your trip.", "ar": "راحة مناسبة للتنقّلات المهنية. يتم تأكيد السيارة المحدّدة وتوفّرها بعد دراسة رحلتك.", "de": "Ein passendes Ambiente für Geschäftsfahrten. Das konkrete Fahrzeug und seine Verfügbarkeit werden nach Prüfung Ihrer Fahrt bestätigt.", "it": "Un ambiente adatto agli spostamenti professionali. Il veicolo esatto e la sua disponibilità vengono confermati dopo aver valutato il viaggio.", "es": "Un entorno adecuado para viajes de negocios. El vehículo exacto y su disponibilidad se confirman tras estudiar su viaje."}, "Espace et confort pour vos voyages. Le véhicule exact et sa disponibilité sont confirmés après étude de votre trajet.": {"en": "Space and comfort for your journeys. The exact vehicle and its availability are confirmed after reviewing your trip.", "ar": "مساحة وراحة لرحلاتك. يتم تأكيد السيارة المحدّدة وتوفّرها بعد دراسة رحلتك.", "de": "Platz und Komfort für Ihre Reisen. Das konkrete Fahrzeug und seine Verfügbarkeit werden nach Prüfung Ihrer Fahrt bestätigt.", "it": "Spazio e comfort per i tuoi viaggi. Il veicolo esatto e la sua disponibilità vengono confermati dopo aver valutato il viaggio.", "es": "Espacio y comodidad para sus viajes. El vehículo exacto y su disponibilidad se confirman tras estudiar su viaje."}, "Une touche distinctive pour vos occasions. Le véhicule exact et sa disponibilité sont confirmés après étude de votre trajet.": {"en": "A distinctive touch for your occasions. The exact vehicle and its availability are confirmed after reviewing your trip.", "ar": "لمسة مميّزة لمناسباتك. يتم تأكيد السيارة المحدّدة وتوفّرها بعد دراسة رحلتك.", "de": "Eine besondere Note für Ihre Anlässe. Das konkrete Fahrzeug und seine Verfügbarkeit werden nach Prüfung Ihrer Fahrt bestätigt.", "it": "Un tocco distintivo per le tue occasioni. Il veicolo esatto e la sua disponibilità vengono confermati dopo aver valutato il viaggio.", "es": "Un toque distintivo para sus ocasiones. El vehículo exacto y su disponibilidad se confirman tras estudiar su viaje."}, "Emblème LIMO VIP SERVICES avec limousine et couronne": {"en": "LIMO VIP SERVICES emblem with limousine and crown", "ar": "شعار LIMO VIP SERVICES مع سيارة ليموزين وتاج", "de": "LIMO VIP SERVICES-Emblem mit Limousine und Krone", "it": "Emblema LIMO VIP SERVICES con limousine e corona", "es": "Emblema de LIMO VIP SERVICES con limusina y corona"}, "Logo officiel LIMO VIP SERVICES": {"en": "Official LIMO VIP SERVICES logo", "ar": "الشعار الرسمي لـ LIMO VIP SERVICES", "de": "Offizielles LIMO VIP SERVICES-Logo", "it": "Logo ufficiale LIMO VIP SERVICES", "es": "Logotipo oficial de LIMO VIP SERVICES"}, "Voiture de luxe dans une ville européenne": {"en": "Luxury car in a European city", "ar": "سيارة فاخرة في مدينة أوروبية", "de": "Luxusauto in einer europäischen Stadt", "it": "Auto di lusso in una città europea", "es": "Coche de lujo en una ciudad europea"}, "Service de chauffeur privé": {"en": "Private chauffeur service", "ar": "خدمة سائق خاص", "de": "Privatchauffeur-Service", "it": "Servizio di autista privato", "es": "Servicio de chófer privado"}, "Voyage longue distance": {"en": "Long-distance journey", "ar": "رحلة طويلة المسافة", "de": "Langstreckenfahrt", "it": "Viaggio a lunga distanza", "es": "Viaje de larga distancia"}, "Transport VIP et événements": {"en": "VIP transport and events", "ar": "نقل VIP والمناسبات", "de": "VIP-Transport und Veranstaltungen", "it": "Trasporto VIP ed eventi", "es": "Transporte VIP y eventos"}, "Aperçu de la demande": {"en": "Request preview", "ar": "معاينة الطلب", "de": "Anfragevorschau", "it": "Anteprima della richiesta", "es": "Vista previa de la solicitud"}, "Accueil | LIMO VIP SERVICES": {"en": "Home | LIMO VIP SERVICES", "ar": "الرئيسية | LIMO VIP SERVICES", "de": "Startseite | LIMO VIP SERVICES", "it": "Home | LIMO VIP SERVICES", "es": "Inicio | LIMO VIP SERVICES"}, "À propos | LIMO VIP SERVICES": {"en": "About | LIMO VIP SERVICES", "ar": "من نحن | LIMO VIP SERVICES", "de": "Über uns | LIMO VIP SERVICES", "it": "Chi siamo | LIMO VIP SERVICES", "es": "Sobre nosotros | LIMO VIP SERVICES"}, "Contact | LIMO VIP SERVICES": {"en": "Contact | LIMO VIP SERVICES", "ar": "اتصل بنا | LIMO VIP SERVICES", "de": "Kontakt | LIMO VIP SERVICES", "it": "Contatti | LIMO VIP SERVICES", "es": "Contacto | LIMO VIP SERVICES"}, "Notre Flotte | LIMO VIP SERVICES": {"en": "Our Fleet | LIMO VIP SERVICES", "ar": "أسطولنا | LIMO VIP SERVICES", "de": "Unsere Flotte | LIMO VIP SERVICES", "it": "La nostra flotta | LIMO VIP SERVICES", "es": "Nuestra flota | LIMO VIP SERVICES"}, "Comment ça marche | LIMO VIP SERVICES": {"en": "How it works | LIMO VIP SERVICES", "ar": "كيف تعمل الخدمة | LIMO VIP SERVICES", "de": "So funktioniert es | LIMO VIP SERVICES", "it": "Come funziona | LIMO VIP SERVICES", "es": "Cómo funciona | LIMO VIP SERVICES"}, "Réservation et Devis | LIMO VIP SERVICES": {"en": "Booking & Quote | LIMO VIP SERVICES", "ar": "الحجز وعرض السعر | LIMO VIP SERVICES", "de": "Buchung & Angebot | LIMO VIP SERVICES", "it": "Prenotazione e preventivo | LIMO VIP SERVICES", "es": "Reserva y presupuesto | LIMO VIP SERVICES"}, "Nos Services | LIMO VIP SERVICES": {"en": "Our Services | LIMO VIP SERVICES", "ar": "خدماتنا | LIMO VIP SERVICES", "de": "Unsere Services | LIMO VIP SERVICES", "it": "I nostri servizi | LIMO VIP SERVICES", "es": "Nuestros servicios | LIMO VIP SERVICES"}, "Chauffeur privé | LIMO VIP SERVICES": {"en": "Private Chauffeur | LIMO VIP SERVICES", "ar": "سائق خاص | LIMO VIP SERVICES", "de": "Privatchauffeur | LIMO VIP SERVICES", "it": "Autista privato | LIMO VIP SERVICES", "es": "Chófer privado | LIMO VIP SERVICES"}, "Voyages longue distance | LIMO VIP SERVICES": {"en": "Long-distance Journeys | LIMO VIP SERVICES", "ar": "رحلات طويلة المسافة | LIMO VIP SERVICES", "de": "Langstreckenfahrten | LIMO VIP SERVICES", "it": "Viaggi a lunga distanza | LIMO VIP SERVICES", "es": "Viajes de larga distancia | LIMO VIP SERVICES"}, "Mobilité professionnelle | LIMO VIP SERVICES": {"en": "Business Mobility | LIMO VIP SERVICES", "ar": "التنقّل المهني | LIMO VIP SERVICES", "de": "Geschäftliche Mobilität | LIMO VIP SERVICES", "it": "Mobilità professionale | LIMO VIP SERVICES", "es": "Movilidad profesional | LIMO VIP SERVICES"}, "Événements & VIP | LIMO VIP SERVICES": {"en": "Events & VIP | LIMO VIP SERVICES", "ar": "المناسبات وVIP | LIMO VIP SERVICES", "de": "Events & VIP | LIMO VIP SERVICES", "it": "Eventi & VIP | LIMO VIP SERVICES", "es": "Eventos & VIP | LIMO VIP SERVICES"}, "Berline VIP | LIMO VIP SERVICES": {"en": "VIP Saloon | LIMO VIP SERVICES", "ar": "سيدان VIP | LIMO VIP SERVICES", "de": "VIP-Limousine | LIMO VIP SERVICES", "it": "Berlina VIP | LIMO VIP SERVICES", "es": "Berlina VIP | LIMO VIP SERVICES"}, "Berline Business | LIMO VIP SERVICES": {"en": "Business Saloon | LIMO VIP SERVICES", "ar": "سيدان للأعمال | LIMO VIP SERVICES", "de": "Business-Limousine | LIMO VIP SERVICES", "it": "Berlina Business | LIMO VIP SERVICES", "es": "Berlina Business | LIMO VIP SERVICES"}, "SUV Luxury | LIMO VIP SERVICES": {"en": "Luxury SUV | LIMO VIP SERVICES", "ar": "سيارة SUV فاخرة | LIMO VIP SERVICES", "de": "Luxury-SUV | LIMO VIP SERVICES", "it": "SUV Luxury | LIMO VIP SERVICES", "es": "SUV de lujo | LIMO VIP SERVICES"}, "Premium Sport | LIMO VIP SERVICES": {"en": "Premium Sport | LIMO VIP SERVICES", "ar": "رياضية مميّزة | LIMO VIP SERVICES", "de": "Premium Sport | LIMO VIP SERVICES", "it": "Premium Sport | LIMO VIP SERVICES", "es": "Premium Sport | LIMO VIP SERVICES"}};
- const langs=['fr','en','ar','de','it','es'];
- const langSelect=document.getElementById('language');
- const originals=new WeakMap();
- const attrOriginals=new WeakMap();
- const textNodes=[];
- const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
- while(walker.nextNode()){const n=walker.currentNode;if(n.nodeValue.trim()){originals.set(n,n.nodeValue);textNodes.push(n);}}
- const attrs=['placeholder','aria-label','alt','title'];
- document.querySelectorAll('*').forEach(el=>{const vals={};attrs.forEach(a=>{if(el.hasAttribute(a)) vals[a]=el.getAttribute(a)});if(Object.keys(vals).length)attrOriginals.set(el,vals);});
- const clean=s=>String(s).replace(/\s+/g,' ').trim();
- function apply(lang){if(!langs.includes(lang))lang='fr';
-   textNodes.forEach(n=>{const original=originals.get(n);const key=clean(original);const translated=dict[key]?.[lang];if(lang==='fr'||!translated){n.nodeValue=original;}else{const lead=original.match(/^\s*/)?.[0]||'';const tail=original.match(/\s*$/)?.[0]||'';n.nodeValue=lead+translated+tail;}});
-   document.querySelectorAll('*').forEach(el=>{const vals=attrOriginals.get(el);if(!vals)return;Object.entries(vals).forEach(([a,original])=>{const translated=dict[clean(original)]?.[lang];el.setAttribute(a,lang==='fr'||!translated?original:translated);});});
-   const title=document.querySelector('title');if(title){const key=clean(title.dataset.frTitle||title.textContent);if(!title.dataset.frTitle)title.dataset.frTitle=key;title.textContent=lang==='fr'?key:(dict[key]?.[lang]||key);}
-   document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.body.classList.toggle('rtl',lang==='ar');
-   document.body.dataset.language=lang;try{localStorage.setItem('limo-language',lang)}catch(e){}
-   const toggle=document.getElementById('themeToggle');if(toggle){const light=document.body.classList.contains('light');const labels={fr:light?'☀ Mode clair':'☾ Mode sombre',en:light?'☀ Light mode':'☾ Dark mode',ar:light?'☀ الوضع الفاتح':'☾ الوضع الداكن',de:light?'☀ Heller Modus':'☾ Dunkelmodus',it:light?'☀ Modalità chiara':'☾ Modalità scura',es:light?'☀ Modo claro':'☾ Modo oscuro'};toggle.textContent=labels[lang];}
-   if(langSelect)langSelect.value=lang;
- }
- if(langSelect)langSelect.addEventListener('change',e=>apply(e.target.value));
- const saved=(()=>{try{return localStorage.getItem('limo-language')}catch(e){return null}})();
- apply(saved||langSelect?.value||'fr');
- const theme=document.getElementById('themeToggle');if(theme)theme.addEventListener('click',()=>{const lang=document.body.dataset.language||'fr';const light=document.body.classList.contains('light');const labels={fr:light?'☀ Mode clair':'☾ Mode sombre',en:light?'☀ Light mode':'☾ Dark mode',ar:light?'☀ الوضع الفاتح':'☾ الوضع الداكن',de:light?'☀ Heller Modus':'☾ Dunkelmodus',it:light?'☀ Modalità chiara':'☾ Modalità scura',es:light?'☀ Modo claro':'☾ Modo oscuro'};theme.textContent=labels[lang];});
-})();
-</script>
-
-<!-- Scroll-centred luxury navigation controller -->
+<section class="page" id="access"><div class="heading"><div><div class="eyebrow">Security & preferences</div><h1>Accès privé</h1><p>Paramètres d’accès et préférences de votre espace de gestion.</p></div></div>
+<div class="access-grid">
+  <section class="panel"><div class="panel-head"><div><h3>État de la session</h3><p>Session locale de démonstration</p></div><span class="access-pill">APERÇU</span></div>
+  <div class="access-row"><span>Accès au tableau de bord</span><b>Déverrouillé sur cet appareil</b></div>
+  <div class="access-row"><span>Authentification serveur</span><b class="not-ready">Non configurée</b></div>
+  <div class="access-row"><span>Base de données</span><b class="not-ready">Non connectée</b></div>
+  <button class="outline-btn logout-btn" id="logoutButton">Se déconnecter</button></section>
+  <section class="panel"><div class="panel-head"><div><h3>Protection à prévoir</h3><p>Pour une mise en production sécurisée</p></div></div>
+  <ul class="security-list"><li>Authentification côté serveur avec sessions sécurisées.</li><li>Rôles et permissions administrateur.</li><li>Connexion HTTPS et protection des routes API.</li><li>Aucun mot de passe ni clé secrète dans le HTML.</li></ul></section>
+</div>
+<div class="notice-v7">Les chiffres, graphiques et modules actuels restent des données de démonstration. Les demandes réelles du site apparaîtront ici après raccordement du Backend et de la base de données.</div>
+</section>
+<div class="disclaimer" style="text-align:center;margin-top:28px">LIMO VIP SERVICES · LUXURY · TRUST · CONNECTIONS</div></main></div>
 <script>
-(()=>{
- const nav=document.querySelector('.site-header .nav');
- if(!nav)return;
- const links=[...nav.querySelectorAll('a')];
- if(!links.length)return;
- const file=location.pathname.split('/').pop()||'index.html';
- let current=links.findIndex(a=>{try{return new URL(a.href,location.href).pathname.split('/').pop()===file}catch(e){return false}});
- if(current<0)current=0;
- let active=current,raf=0,resizeTimer=0,lastScrollY=window.scrollY;
- const center=(el,behavior='smooth')=>{
-   if(!el)return;
-   // Symmetric side gutters let even the first/last item sit exactly in the viewport centre.
-   const side=Math.max(0,(nav.clientWidth-el.getBoundingClientRect().width)/2);
-   nav.style.paddingLeft=side+'px';
-   nav.style.paddingRight=side+'px';
-   requestAnimationFrame(()=>{
-     const nr=nav.getBoundingClientRect(),er=el.getBoundingClientRect();
-     const delta=(er.left-nr.left)+(er.width/2)-(nav.clientWidth/2);
-     nav.scrollTo({left:nav.scrollLeft+delta,behavior});
-   });
- };
- const paint=(index,move=true)=>{
-   active=Math.max(0,Math.min(links.length-1,index));
-   links.forEach((a,i)=>{
-     a.classList.toggle('nav-focus',i===active);
-     a.classList.toggle('nav-near',Math.abs(i-active)===1);
-     a.classList.toggle('nav-far',Math.abs(i-active)>1);
-     if(i===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
-   });
-   if(move)center(links[active]);
- };
- const update=()=>{
-   raf=0;
-   const y=window.scrollY;
-   const goingDown=y>lastScrollY+1;
-   lastScrollY=y;
-   // Scrolling upward must never move the horizontal carousel or change its selected item.
-   if(!goingDown)return;
-   const max=document.documentElement.scrollHeight-innerHeight;
-   const progress=max>0?Math.min(1,Math.max(0,y/max)):0;
-   const remaining=links.length-1-current;
-   const next=current+(remaining>0?Math.round(progress*remaining):0);
-   if(next!==active)paint(next,true);
- };
- paint(current,true);
- addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(update)},{passive:true});
- addEventListener('resize',()=>{
-   clearTimeout(resizeTimer);
-   resizeTimer=setTimeout(()=>center(links[active],'auto'),80);
- },{passive:true});
- links.forEach((a,i)=>a.addEventListener('click',()=>paint(i,true)));
+const today=document.getElementById('today');today.textContent=new Intl.DateTimeFormat('fr-FR',{weekday:'short',day:'numeric',month:'short',year:'numeric'}).format(new Date());const labels={overview:'Dashboard',bookings:'Réservations',clients:'Clients',drivers:'Chauffeurs & Partenaires',fleet:'Flotte',quotes:'Devis & Factures',access:'Accès privé'};function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('crumb').textContent=labels[id]||'Dashboard';window.scrollTo({top:0,behavior:'smooth'});}document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>{showPage(b.dataset.page);b.classList.remove('tap-pop');void b.offsetWidth;b.classList.add('tap-pop');setTimeout(()=>b.classList.remove('tap-pop'),360);}));
+const charts={7:{line:'M0 140 L100 118 L200 130 L300 78 L400 94 L500 52 L600 68 L700 20',total:'8 420 €',labels:['Lun','Mar','Mer','Jeu','Ven','Sam','Dim']},30:{line:'M0 145 L70 125 L140 132 L210 90 L280 110 L350 65 L420 82 L490 45 L560 62 L630 30 L700 18',total:'24 850 €',labels:['01','04','08','12','16','20','24','30']},12:{line:'M0 150 L64 138 L128 115 L192 126 L256 92 L320 105 L384 70 L448 83 L512 48 L576 59 L640 28 L700 15',total:'186 300 €',labels:['Jan','Fév','Mar','Avr','Mai','Juin','Juil','Août','Sep','Oct','Nov','Déc']}};document.querySelectorAll('[data-period]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-period]').forEach(x=>x.classList.toggle('active',x===btn));const d=charts[btn.dataset.period];document.getElementById('chartLine').setAttribute('d',d.line);document.getElementById('chartArea').setAttribute('d',d.line+' L700 180 L0 180Z');const end=d.line.match(/L700 ([\d.]+)/);document.getElementById('chartDot').setAttribute('cy',end?end[1]:20);document.getElementById('chartTotal').textContent=d.total;document.getElementById('chartLabels').innerHTML=d.labels.map(x=>'<span>'+x+'</span>').join('');}));
+
+// V7 — local demo login gate only; never stores the entered password.
+(function(){
+  const screen=document.getElementById('loginScreen');
+  const app=document.getElementById('adminApp');
+  const form=document.getElementById('demoLoginForm');
+  const error=document.getElementById('loginError');
+  const key='lvs_demo_session_v7';
+  function unlock(){screen.classList.add('hidden');app.classList.add('ready');}
+  if(sessionStorage.getItem(key)==='1') unlock();
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    const email=document.getElementById('loginEmail').value.trim();
+    const password=document.getElementById('loginPassword').value;
+    if(!email || !password){error.textContent='Veuillez remplir les deux champs.';return;}
+    sessionStorage.setItem(key,'1');
+    document.getElementById('loginPassword').value='';
+    error.textContent='';
+    unlock();
+  });
+  document.getElementById('logoutButton').addEventListener('click',function(){
+    sessionStorage.removeItem(key);
+    app.classList.remove('ready');
+    screen.classList.remove('hidden');
+    document.getElementById('loginPassword').value='';
+    document.getElementById('loginEmail').value='';
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
 })();
-</script>
-</body></html>
+(function(){
+  const btn=document.getElementById('themeToggle');
+  const saved=localStorage.getItem('lvs_theme_v7');
+  if(saved==='light') document.documentElement.setAttribute('data-theme','light');
+  function refresh(){
+    const light=document.documentElement.getAttribute('data-theme')==='light';
+    btn.textContent=light?'☾':'☼';
+    btn.title=light?'Mode sombre':'Mode clair';
+    btn.setAttribute('aria-label',light?'Activer le mode sombre':'Activer le mode clair');
+    document.querySelector('meta[name="theme-color"]').content=light?'#f2f4f7':'#080b10';
+  }
+  refresh();
+  btn.addEventListener('click',function(){
+    const light=document.documentElement.getAttribute('data-theme')!=='light';
+    document.documentElement.setAttribute('data-theme',light?'light':'dark');
+    localStorage.setItem('lvs_theme_v7',light?'light':'dark');
+    refresh();
+  });
+})();
+if('serviceWorker' in navigator && location.protocol!=='file:'){
+  window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
+}
+
+</script></body></html>
